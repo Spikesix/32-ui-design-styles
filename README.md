@@ -2,6 +2,8 @@
 
 **32 visual directions. 64 palettes. One practical design reference.**
 
+Created by **[Spikesix](https://github.com/Spikesix)**.
+
 A self-contained UI design handbook for people and coding agents. Explore complete style profiles, compare visual directions, export design tokens, and start from runnable HTML examples instead of a palette swap.
 
 Packaged as an **agent skill inside a plugin**. Everything runs locally; no API key, account connection, external server, package installation, or runtime dependency is required. The optional command-line helper uses Python 3.9+.
@@ -147,7 +149,7 @@ Validation checks the manifest, local resource links, catalog, source palettes, 
 
 An optional [GitHub Actions template](docs/ci/README.md) is included for automated checks. It is not enabled in the initial publication.
 
-Packaging produces `dist/ui-design-handbook-1.0.0.zip` and `dist/SHA256SUMS.txt`. The ZIP contains one plugin directory and includes the license. Archives are built locally and are excluded from Git. See [installation](docs/INSTALLATION.md) for the difference between the plugin ZIP and GitHub's source ZIP.
+Packaging produces `dist/ui-design-handbook-1.0.1.zip` and `dist/SHA256SUMS.txt`. The ZIP contains one plugin directory and includes the license. Archives are built locally and are excluded from Git. See [installation](docs/INSTALLATION.md) for the difference between the plugin ZIP and GitHub's source ZIP.
 
 ## Scope and source fidelity
 

@@ -37,7 +37,7 @@ python scripts/validate.py
 python scripts/package.py
 ```
 
-The output is `dist/ui-design-handbook-1.0.0.zip`. It contains one `ui-design-handbook/` directory with `plugin.json`, the skill and required assets. Its internal identity is preserved for compatibility; its display name is **32 UI Design Styles**.
+The output is `dist/ui-design-handbook-1.0.1.zip`. It contains one `ui-design-handbook/` directory with `plugin.json`, the skill and required assets. Its internal identity is preserved for compatibility; its display name is **32 UI Design Styles**.
 
 Use that archive with a host's supported plugin import or developer-upload workflow. Import availability depends on the host and account. This GitHub repository is not itself a public listing in the OpenAI plugin directory. See the [official packaging documentation](https://developers.openai.com/plugins/build/plugins).
 

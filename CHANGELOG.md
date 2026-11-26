@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 - Creator attribution
+
+- Credit **Spikesix** as the creator in the README, copyright notice and plugin author metadata.
+- Use the public pseudonym for current publication commits and rebuild the distribution with the corrected attribution.
+
 ## 1.0.0 - Initial public source release
 
 - Published the existing offline UI Design Handbook skill as **32 UI Design Styles**.

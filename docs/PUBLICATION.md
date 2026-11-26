@@ -17,7 +17,7 @@ Before publication, review the exact Git snapshot and distribution ZIP for:
 
 The project validators provide repeatable pattern and metadata checks. A separate secret scanner supplements them before publication. Pattern checks are useful evidence, not a guarantee that every possible secret or personal detail can be recognized automatically.
 
-The public repository URL and GitHub account handle are necessarily public. Source-document hashes are retained solely for source integrity. Page references use neutral numeric filenames. Publication commits use a project identity rather than a personal name or email address.
+The public repository URL and GitHub account handle are necessarily public. The creator is credited under the public pseudonym **Spikesix**. Source-document hashes are retained solely for source integrity. Page references use neutral numeric filenames. Current publication commits use that pseudonym and GitHub's public noreply address; the initial publication used a neutral project identity. No private name or personal email address is included.
 
 ## Runtime data
 

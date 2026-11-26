@@ -1,0 +1,23 @@
+name: Validate project
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Validate source and embedded JavaScript
+        run: python3 scripts/validate.py --require-node
+      - name: Build and verify distribution
+        run: python3 scripts/package.py

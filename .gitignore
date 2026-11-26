@@ -1,0 +1,35 @@
+# Generated distributions and local build artifacts
+/dist/
+/.build/
+/output/
+/sketch.html
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# Credentials and private workstation configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.ssh/
+.codex/
+.agents/
+.vscode/
+.idea/
+*receipt*.json
+
+# Source binaries and archive outputs are not public source inputs
+*.pdf
+*.zip
+*.tar.gz
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini

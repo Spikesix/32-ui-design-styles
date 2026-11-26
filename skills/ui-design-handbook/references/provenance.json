@@ -1,0 +1,28 @@
+{
+  "source_filename": "UI_Design_Handbook_EN_Warm_Editorial_Intro.pdf",
+  "source_sha256": "21e3f67b648cbddf90a7a2d87d2b00e7399081e03a720cac651dfc054bac9494",
+  "source_bytes": 76228162,
+  "physical_pages": 94,
+  "printed_pages": 62,
+  "preserved": [
+    "all raw page text",
+    "all 94 rendered page references",
+    "all 32 complete profiles",
+    "all 64 original five-role palettes",
+    "all original source links"
+  ],
+  "normalization": "Readable Markdown replaces NUL with a bullet; raw extraction is preserved separately.",
+  "authored_additions": [
+    "workflow skill",
+    "32 HTML interpretations",
+    "token export and contrast helper",
+    "implementation recipes",
+    "review rubric",
+    "usage examples"
+  ],
+  "limits": [
+    "The 32 styles are handbook archetypes, not a universal official taxonomy.",
+    "Printed palette contrast covers Text/BG only, not all component combinations.",
+    "Examples demonstrate application; they are not an official platform component library."
+  ]
+}

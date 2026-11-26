@@ -1,0 +1,36 @@
+{
+  "source_fidelity": {
+    "unchanged_source_sha256": "21e3f67b648cbddf90a7a2d87d2b00e7399081e03a720cac651dfc054bac9494",
+    "raw_pages_matched": 94,
+    "complete_profiles_matched": 32,
+    "exact_source_colors_matched": 320
+  },
+  "helper": {
+    "styles": 32,
+    "palettes": 64,
+    "source_pages": 94,
+    "examples": 32,
+    "palette_text_ratios": "matched source rounding",
+    "on_action_pairs": "all 128 authored pairs >= 4.5:1",
+    "scope": "data and resource integrity; not a full accessibility or native platform audit"
+  },
+  "browser": {
+    "pages": 32,
+    "paletteChecks": 64,
+    "viewportChecks": 128,
+    "behaviorChecks": [
+      "validation preserves input; loading and success states",
+      "tabs support keyboard arrows and selected panels",
+      "all six difficult states and recovery",
+      "search, zero-results, sort, selection, dialog cancel/confirm",
+      "switch state and reduced-motion CSS"
+    ],
+    "errors": [],
+    "minimumKnobDifferences": 6
+  },
+  "limits": [
+    "Browser checks cover Chromium at 375 and 1440 pixels, both palettes.",
+    "Selected examples were visually inspected; this is not an exhaustive accessibility certification.",
+    "A skills-only plugin has no external MCP server or native UI connection to test."
+  ]
+}

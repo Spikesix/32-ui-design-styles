@@ -1,0 +1,964 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "layout": "workspace",
+      "density": "medium",
+      "base": 8,
+      "gap": 24,
+      "section": 48,
+      "radius": 8,
+      "border": 1,
+      "depth": "minimal",
+      "font": "Inter, Arial, sans-serif",
+      "display": "Inter, Arial, sans-serif",
+      "motion_ms": 140,
+      "imagery": "quiet diagram",
+      "interaction_grammar": "clear outline",
+      "content": {
+        "brand": "Noma",
+        "title": "Home energy",
+        "subtitle": "A clearer view of your home.",
+        "action": "Optimize usage",
+        "metric": "Energy today",
+        "value": "6.4 kWh",
+        "items": [
+          "Climate",
+          "Kitchen",
+          "Office"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 2,
+      "layout": "editorial",
+      "density": "low",
+      "base": 8,
+      "gap": 32,
+      "section": 80,
+      "radius": 0,
+      "border": 1,
+      "depth": "none",
+      "font": "Inter, Arial, sans-serif",
+      "display": "Noto Serif, Georgia, serif",
+      "motion_ms": 180,
+      "imagery": "architectural narrative",
+      "interaction_grammar": "ink underline",
+      "content": {
+        "brand": "FORM",
+        "title": "Living with nature",
+        "subtitle": "Spaces that bring the outside in.",
+        "action": "Read the story",
+        "metric": "This issue",
+        "value": "No. 24",
+        "items": [
+          "Architecture",
+          "Culture",
+          "Interiors"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 3,
+      "layout": "swiss",
+      "density": "medium",
+      "base": 4,
+      "gap": 16,
+      "section": 48,
+      "radius": 0,
+      "border": 1,
+      "depth": "none",
+      "font": "Helvetica Neue, Helvetica, Arial, sans-serif",
+      "display": "Helvetica Neue, Helvetica, Arial, sans-serif",
+      "motion_ms": 120,
+      "imagery": "geometric architecture",
+      "interaction_grammar": "solid accent block",
+      "content": {
+        "brand": "KUNST",
+        "title": "Visible structures",
+        "subtitle": "Space / form / society.",
+        "action": "Explore exhibition",
+        "metric": "Exhibition",
+        "value": "03",
+        "items": [
+          "Guided tour",
+          "Artist talk",
+          "Film screening"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 4,
+      "layout": "poster",
+      "density": "low",
+      "base": 8,
+      "gap": 40,
+      "section": 96,
+      "radius": 0,
+      "border": 2,
+      "depth": "none",
+      "font": "Space Grotesk, Arial, sans-serif",
+      "display": "Archivo Black, Impact, Arial, sans-serif",
+      "motion_ms": 160,
+      "imagery": "type as graphic",
+      "interaction_grammar": "bold rule",
+      "content": {
+        "brand": "PULSE",
+        "title": "LIVE TONIGHT",
+        "subtitle": "Real sound. Real moments.",
+        "action": "Get tickets",
+        "metric": "Doors open",
+        "value": "21:00",
+        "items": [
+          "Juno",
+          "Maya Sol",
+          "The Blocks"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 5,
+      "layout": "workspace",
+      "density": "medium",
+      "base": 8,
+      "gap": 24,
+      "section": 64,
+      "radius": 12,
+      "border": 1,
+      "depth": "low",
+      "font": "Inter, Arial, sans-serif",
+      "display": "Manrope, Arial, sans-serif",
+      "motion_ms": 180,
+      "imagery": "product diagram",
+      "interaction_grammar": "tonal selection",
+      "content": {
+        "brand": "Flowbase",
+        "title": "Business overview",
+        "subtitle": "Your work, clearly organized.",
+        "action": "Create invoice",
+        "metric": "Open projects",
+        "value": "12",
+        "items": [
+          "Design review",
+          "Client update",
+          "Invoice draft"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 6,
+      "layout": "workspace",
+      "density": "high",
+      "base": 4,
+      "gap": 12,
+      "section": 32,
+      "radius": 6,
+      "border": 1,
+      "depth": "low",
+      "font": "IBM Plex Sans, Segoe UI, Arial, sans-serif",
+      "display": "IBM Plex Sans, Segoe UI, Arial, sans-serif",
+      "motion_ms": 120,
+      "imagery": "status diagram",
+      "interaction_grammar": "labeled row highlight",
+      "content": {
+        "brand": "GridOps",
+        "title": "Work orders",
+        "subtitle": "Keep every team moving.",
+        "action": "New work order",
+        "metric": "Open orders",
+        "value": "48",
+        "items": [
+          "Transformer inspection",
+          "Permit review",
+          "Crew assignment"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 7,
+      "layout": "dashboard",
+      "density": "high",
+      "base": 4,
+      "gap": 16,
+      "section": 32,
+      "radius": 4,
+      "border": 1,
+      "depth": "none",
+      "font": "IBM Plex Sans, Arial, sans-serif",
+      "display": "Inter, Arial, sans-serif",
+      "motion_ms": 140,
+      "imagery": "labeled telemetry",
+      "interaction_grammar": "crosshair and outlined status",
+      "content": {
+        "brand": "Northstar Ops",
+        "title": "Service overview",
+        "subtitle": "Signals that lead to action.",
+        "action": "View services",
+        "metric": "Availability",
+        "value": "99.97%",
+        "items": [
+          "API Gateway",
+          "Auth service",
+          "Workers"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 8,
+      "layout": "industrial",
+      "density": "high",
+      "base": 4,
+      "gap": 12,
+      "section": 24,
+      "radius": 2,
+      "border": 2,
+      "depth": "panel",
+      "font": "IBM Plex Sans Condensed, Arial Narrow, Arial, sans-serif",
+      "display": "Roboto Condensed, Arial Narrow, Arial, sans-serif",
+      "motion_ms": 120,
+      "imagery": "process schematic",
+      "interaction_grammar": "hard alarm frame",
+      "content": {
+        "brand": "Aqua Control",
+        "title": "Process overview",
+        "subtitle": "Recognize state. Act precisely.",
+        "action": "Inspect process",
+        "metric": "Tank level",
+        "value": "72%",
+        "items": [
+          "Feed pump",
+          "Filter unit",
+          "Clean water tank"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 9,
+      "layout": "command",
+      "density": "high",
+      "base": 4,
+      "gap": 8,
+      "section": 24,
+      "radius": 0,
+      "border": 1,
+      "depth": "none",
+      "font": "JetBrains Mono, Consolas, monospace",
+      "display": "JetBrains Mono, Consolas, monospace",
+      "motion_ms": 120,
+      "imagery": "text logs",
+      "interaction_grammar": "prompt and cursor",
+      "content": {
+        "brand": "Deployr",
+        "title": "Deployment console",
+        "subtitle": "A focused technical workspace.",
+        "action": "Run preview",
+        "metric": "Services online",
+        "value": "12",
+        "items": [
+          "API gateway",
+          "Web worker",
+          "Database"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 10,
+      "layout": "modular",
+      "density": "medium",
+      "base": 4,
+      "gap": 16,
+      "section": 48,
+      "radius": 24,
+      "border": 0,
+      "depth": "tonal",
+      "font": "Roboto, Arial, sans-serif",
+      "display": "Roboto, Arial, sans-serif",
+      "motion_ms": 200,
+      "imagery": "meal illustration",
+      "interaction_grammar": "tonal state layer",
+      "content": {
+        "brand": "Pantry",
+        "title": "Meals made simple",
+        "subtitle": "Good food, one clear plan.",
+        "action": "Add meal",
+        "metric": "Weekly plan",
+        "value": "6 meals",
+        "items": [
+          "Chicken bowl",
+          "Lentil soup",
+          "Greek salad"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 11,
+      "layout": "workspace",
+      "density": "medium",
+      "base": 4,
+      "gap": 20,
+      "section": 48,
+      "radius": 8,
+      "border": 1,
+      "depth": "fluent",
+      "font": "Segoe UI, Arial, sans-serif",
+      "display": "Segoe UI, Arial, sans-serif",
+      "motion_ms": 160,
+      "imagery": "file and approval symbols",
+      "interaction_grammar": "subtle elevation",
+      "content": {
+        "brand": "Relay",
+        "title": "Studio workspace",
+        "subtitle": "Files and decisions, together.",
+        "action": "New document",
+        "metric": "Approvals",
+        "value": "4",
+        "items": [
+          "Project brief",
+          "Brand assets",
+          "Research notes"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 12,
+      "layout": "workspace",
+      "density": "medium",
+      "base": 8,
+      "gap": 20,
+      "section": 48,
+      "radius": 16,
+      "border": 1,
+      "depth": "low",
+      "font": "-apple-system, BlinkMacSystemFont, system-ui, sans-serif",
+      "display": "-apple-system, BlinkMacSystemFont, system-ui, sans-serif",
+      "motion_ms": 180,
+      "imagery": "travel illustration",
+      "interaction_grammar": "adaptive-style tint",
+      "content": {
+        "brand": "Trips",
+        "title": "Your next journey",
+        "subtitle": "Keep the moments that matter.",
+        "action": "View itinerary",
+        "metric": "Upcoming",
+        "value": "4 days",
+        "items": [
+          "Hotel check-in",
+          "Scenic trail",
+          "Dinner reservation"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 13,
+      "layout": "modular",
+      "density": "medium",
+      "base": 8,
+      "gap": 16,
+      "section": 40,
+      "radius": 4,
+      "border": 1,
+      "depth": "none",
+      "font": "Arial, sans-serif",
+      "display": "Arial, sans-serif",
+      "motion_ms": 120,
+      "imagery": "flat transit map",
+      "interaction_grammar": "solid color block",
+      "content": {
+        "brand": "CityHop",
+        "title": "Move around easily",
+        "subtitle": "Your city, one connection away.",
+        "action": "Where to?",
+        "metric": "Next departure",
+        "value": "5 min",
+        "items": [
+          "Trastevere",
+          "Termini",
+          "San Giovanni"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 14,
+      "layout": "media",
+      "density": "medium",
+      "base": 8,
+      "gap": 24,
+      "section": 64,
+      "radius": 22,
+      "border": 1,
+      "depth": "glass",
+      "font": "Inter, Arial, sans-serif",
+      "display": "Inter, Arial, sans-serif",
+      "motion_ms": 180,
+      "imagery": "mountain backdrop",
+      "interaction_grammar": "opaque bordered focus",
+      "content": {
+        "brand": "Alpine",
+        "title": "Above the ordinary",
+        "subtitle": "A quieter view of the mountains.",
+        "action": "View trail",
+        "metric": "Current weather",
+        "value": "8°C",
+        "items": [
+          "Seceda ridge",
+          "Hourly forecast",
+          "Trail conditions"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 15,
+      "layout": "controls",
+      "density": "medium",
+      "base": 8,
+      "gap": 24,
+      "section": 48,
+      "radius": 20,
+      "border": 1,
+      "depth": "soft",
+      "font": "Arial, sans-serif",
+      "display": "Arial, sans-serif",
+      "motion_ms": 160,
+      "imagery": "tactile control diagram",
+      "interaction_grammar": "inset plus border",
+      "content": {
+        "brand": "Haven",
+        "title": "Comfort at home",
+        "subtitle": "Your home, your way.",
+        "action": "Apply comfort mode",
+        "metric": "Living room",
+        "value": "22.5°C",
+        "items": [
+          "Lighting",
+          "Air purifier",
+          "Energy usage"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 16,
+      "layout": "controls",
+      "density": "medium",
+      "base": 8,
+      "gap": 16,
+      "section": 48,
+      "radius": 10,
+      "border": 2,
+      "depth": "physical",
+      "font": "Georgia, serif",
+      "display": "Georgia, serif",
+      "motion_ms": 160,
+      "imagery": "brushed metal instrument",
+      "interaction_grammar": "physical pressed face",
+      "content": {
+        "brand": "StudioDeck",
+        "title": "Golden hours",
+        "subtitle": "A tactile space for your sound.",
+        "action": "Play preview",
+        "metric": "Now playing",
+        "value": "02:14",
+        "items": [
+          "Midnight drive",
+          "Fading light",
+          "Echoes"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 17,
+      "layout": "bento",
+      "density": "medium",
+      "base": 8,
+      "gap": 12,
+      "section": 48,
+      "radius": 20,
+      "border": 1,
+      "depth": "low",
+      "font": "Inter, Arial, sans-serif",
+      "display": "Inter, Arial, sans-serif",
+      "motion_ms": 180,
+      "imagery": "self-contained modules",
+      "interaction_grammar": "tile outline",
+      "content": {
+        "brand": "Dayframe",
+        "title": "A day in focus",
+        "subtitle": "Small modules. Clear priorities.",
+        "action": "Plan your day",
+        "metric": "Focus time",
+        "value": "28 min",
+        "items": [
+          "Team sync",
+          "Design review",
+          "Groceries"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 18,
+      "layout": "poster",
+      "density": "medium",
+      "base": 8,
+      "gap": 16,
+      "section": 48,
+      "radius": 0,
+      "border": 3,
+      "depth": "none",
+      "font": "Arial, sans-serif",
+      "display": "Arial, Helvetica, sans-serif",
+      "motion_ms": 120,
+      "imagery": "raw cinema poster",
+      "interaction_grammar": "heavy underline",
+      "content": {
+        "brand": "RAW SCREEN",
+        "title": "TONIGHT",
+        "subtitle": "Independent cinema. Direct access.",
+        "action": "Buy ticket",
+        "metric": "Screen one",
+        "value": "21:30",
+        "items": [
+          "The last frame",
+          "Night shift",
+          "Signal"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 19,
+      "layout": "modular",
+      "density": "medium",
+      "base": 8,
+      "gap": 20,
+      "section": 64,
+      "radius": 10,
+      "border": 3,
+      "depth": "hard",
+      "font": "Space Grotesk, Arial, sans-serif",
+      "display": "Archivo Black, Arial Black, Arial, sans-serif",
+      "motion_ms": 160,
+      "imagery": "sticker geometry",
+      "interaction_grammar": "hard shadow shift",
+      "content": {
+        "brand": "BUDDY",
+        "title": "A brighter daily streak",
+        "subtitle": "Small habits. Big energy.",
+        "action": "Add habit",
+        "metric": "Today",
+        "value": "3 / 5",
+        "items": [
+          "Drink water",
+          "Walk 30 min",
+          "Read 20 pages"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 20,
+      "layout": "collage",
+      "density": "medium",
+      "base": 8,
+      "gap": 24,
+      "section": 72,
+      "radius": 8,
+      "border": 2,
+      "depth": "hard",
+      "font": "Arial, sans-serif",
+      "display": "Impact, Arial, sans-serif",
+      "motion_ms": 200,
+      "imagery": "layered event collage",
+      "interaction_grammar": "high contrast label",
+      "content": {
+        "brand": "LOUDER",
+        "title": "TONIGHT IN ROME",
+        "subtitle": "Music. Art. Everything in between.",
+        "action": "Explore events",
+        "metric": "This week",
+        "value": "24 events",
+        "items": [
+          "Elektro sundown",
+          "Fragments of tomorrow",
+          "Jazz sessions"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 21,
+      "layout": "luxury",
+      "density": "low",
+      "base": 8,
+      "gap": 48,
+      "section": 120,
+      "radius": 0,
+      "border": 1,
+      "depth": "none",
+      "font": "Arial, sans-serif",
+      "display": "Fraunces, Georgia, serif",
+      "motion_ms": 280,
+      "imagery": "watch and material still life",
+      "interaction_grammar": "fine rule and spacing",
+      "content": {
+        "brand": "MAISON AURELIA",
+        "title": "Objects made to endure",
+        "subtitle": "Considered details. Lasting value.",
+        "action": "Explore collection",
+        "metric": "The collection",
+        "value": "Autumn",
+        "items": [
+          "Timepieces",
+          "Leather goods",
+          "Writing instruments"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 22,
+      "layout": "cinematic",
+      "density": "low",
+      "base": 8,
+      "gap": 32,
+      "section": 96,
+      "radius": 12,
+      "border": 1,
+      "depth": "cinematic",
+      "font": "Inter, Arial, sans-serif",
+      "display": "Georgia, serif",
+      "motion_ms": 260,
+      "imagery": "night mountain scene",
+      "interaction_grammar": "isolated luminous action",
+      "content": {
+        "brand": "ASTRA",
+        "title": "A clear sky tonight",
+        "subtitle": "Great conditions for stargazing.",
+        "action": "Start observing",
+        "metric": "Sky quality",
+        "value": "8 / 10",
+        "items": [
+          "Andromeda galaxy",
+          "Moon phase",
+          "Observation window"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 23,
+      "layout": "story",
+      "density": "low",
+      "base": 8,
+      "gap": 32,
+      "section": 64,
+      "radius": 28,
+      "border": 1,
+      "depth": "low",
+      "font": "Source Sans 3, Source Sans Pro, Trebuchet MS, sans-serif",
+      "display": "Georgia, serif",
+      "motion_ms": 200,
+      "imagery": "plant and earth scene",
+      "interaction_grammar": "organic outline",
+      "content": {
+        "brand": "Rooted",
+        "title": "Your plants are doing well",
+        "subtitle": "A little care today keeps them happy tomorrow.",
+        "action": "Add plant",
+        "metric": "Plant health",
+        "value": "8 healthy",
+        "items": [
+          "Monstera",
+          "Calathea",
+          "Olive tree"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 24,
+      "layout": "illustration",
+      "density": "low",
+      "base": 8,
+      "gap": 40,
+      "section": 64,
+      "radius": 12,
+      "border": 1,
+      "depth": "none",
+      "font": "Arial, sans-serif",
+      "display": "Georgia, serif",
+      "motion_ms": 200,
+      "imagery": "custom travel scene",
+      "interaction_grammar": "art-derived accent",
+      "content": {
+        "brand": "Wanderkind",
+        "title": "Stories around Rome",
+        "subtitle": "Local places, hidden corners, real stories.",
+        "action": "Explore the city",
+        "metric": "Featured route",
+        "value": "3.5 km",
+        "items": [
+          "Trastevere highlights",
+          "Local studio",
+          "Market stories"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 25,
+      "layout": "sketch",
+      "density": "low",
+      "base": 8,
+      "gap": 24,
+      "section": 64,
+      "radius": 3,
+      "border": 2,
+      "depth": "none",
+      "font": "Arial, sans-serif",
+      "display": "Comic Sans MS, cursive",
+      "motion_ms": 160,
+      "imagery": "notebook annotations",
+      "interaction_grammar": "rough ink border",
+      "content": {
+        "brand": "Kitchenbook",
+        "title": "Lemon herb chicken",
+        "subtitle": "Good food for your bright days.",
+        "action": "Start cooking",
+        "metric": "Kitchen timer",
+        "value": "12:30",
+        "items": [
+          "Chicken thighs",
+          "Fresh lemons",
+          "Olive oil"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 26,
+      "layout": "playful",
+      "density": "medium",
+      "base": 8,
+      "gap": 24,
+      "section": 64,
+      "radius": 26,
+      "border": 2,
+      "depth": "low",
+      "font": "Nunito, Trebuchet MS, sans-serif",
+      "display": "Fredoka, Trebuchet MS, sans-serif",
+      "motion_ms": 200,
+      "imagery": "friendly character",
+      "interaction_grammar": "large spring-like control",
+      "content": {
+        "brand": "POGO",
+        "title": "Ready for today’s quest?",
+        "subtitle": "Small steps. A brighter you.",
+        "action": "Start next quest",
+        "metric": "Experience",
+        "value": "420 XP",
+        "items": [
+          "10 minute walk",
+          "Climb 6 floors",
+          "Stretch break"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 27,
+      "layout": "memphis",
+      "density": "medium",
+      "base": 8,
+      "gap": 32,
+      "section": 64,
+      "radius": 0,
+      "border": 2,
+      "depth": "none",
+      "font": "Poppins, Arial, sans-serif",
+      "display": "Space Grotesk, Arial Black, Arial, sans-serif",
+      "motion_ms": 160,
+      "imagery": "geometric pattern field",
+      "interaction_grammar": "separate solid controls",
+      "content": {
+        "brand": "MODULO",
+        "title": "MAKE SPACE FOR COLOR",
+        "subtitle": "Interior ideas, shaped by geometry.",
+        "action": "Start a moodboard",
+        "metric": "Saved boards",
+        "value": "08",
+        "items": [
+          "Circles and curves",
+          "Angles and edges",
+          "Pattern library"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 28,
+      "layout": "retro",
+      "density": "medium",
+      "base": 8,
+      "gap": 24,
+      "section": 64,
+      "radius": 2,
+      "border": 2,
+      "depth": "none",
+      "font": "Georgia, serif",
+      "display": "Impact, Arial, sans-serif",
+      "motion_ms": 180,
+      "imagery": "print road landscape",
+      "interaction_grammar": "print stamp selection",
+      "content": {
+        "brand": "ROADBOOK",
+        "title": "THE OPEN ROAD",
+        "subtitle": "Your road companion, reimagined.",
+        "action": "View itinerary",
+        "metric": "Next stop",
+        "value": "Joshua Tree",
+        "items": [
+          "Los Angeles",
+          "Joshua Tree",
+          "Palm Springs"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 29,
+      "layout": "chrome",
+      "density": "medium",
+      "base": 8,
+      "gap": 32,
+      "section": 72,
+      "radius": 32,
+      "border": 1,
+      "depth": "chrome",
+      "font": "Arial, sans-serif",
+      "display": "Arial Black, Arial, sans-serif",
+      "motion_ms": 200,
+      "imagery": "chrome object scene",
+      "interaction_grammar": "glossy capsule",
+      "content": {
+        "brand": "GLOSS+",
+        "title": "ICONIC AGAIN",
+        "subtitle": "The future is back.",
+        "action": "Shop the drop",
+        "metric": "New arrivals",
+        "value": "12 pieces",
+        "items": [
+          "Chrome shoulder bag",
+          "Razor sunglasses",
+          "Orbit charm"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 30,
+      "layout": "hud",
+      "density": "high",
+      "base": 4,
+      "gap": 12,
+      "section": 32,
+      "radius": 0,
+      "border": 1,
+      "depth": "neon",
+      "font": "JetBrains Mono, Consolas, monospace",
+      "display": "Rajdhani, Arial Narrow, Arial, sans-serif",
+      "motion_ms": 160,
+      "imagery": "route grid",
+      "interaction_grammar": "clipped selected frame",
+      "content": {
+        "brand": "NIGHTGRID",
+        "title": "ROUTE ACTIVE",
+        "subtitle": "City routing / signal live.",
+        "action": "Start guidance",
+        "metric": "Distance",
+        "value": "2.4 km",
+        "items": [
+          "Pickup point",
+          "Route updates",
+          "Alternate route"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 31,
+      "layout": "spatial",
+      "density": "low",
+      "base": 8,
+      "gap": 40,
+      "section": 80,
+      "radius": 14,
+      "border": 1,
+      "depth": "spatial",
+      "font": "Inter, Arial, sans-serif",
+      "display": "Inter, Arial, sans-serif",
+      "motion_ms": 220,
+      "imagery": "layered room scene",
+      "interaction_grammar": "stable dock around scene",
+      "content": {
+        "brand": "STUDIO / SPACE",
+        "title": "Make room for possibility",
+        "subtitle": "A spatial product study.",
+        "action": "Place object",
+        "metric": "Rotation",
+        "value": "35°",
+        "items": [
+          "Clay finish",
+          "Oat finish",
+          "Graphite finish"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    },
+    {
+      "id": 32,
+      "layout": "mono",
+      "density": "low",
+      "base": 8,
+      "gap": 32,
+      "section": 64,
+      "radius": 0,
+      "border": 1,
+      "depth": "none",
+      "font": "Georgia, serif",
+      "display": "Georgia, serif",
+      "motion_ms": 140,
+      "imagery": "value-only composition",
+      "interaction_grammar": "pattern and label",
+      "content": {
+        "brand": "STILL",
+        "title": "A quiet place to focus",
+        "subtitle": "Hierarchy, through value and space.",
+        "action": "Open workspace",
+        "metric": "Your collection",
+        "value": "15 items",
+        "items": [
+          "Notes",
+          "Reading list",
+          "Saved studies"
+        ]
+      },
+      "origin": "Plugin-authored interpretation; source profile is authoritative."
+    }
+  ]
+}

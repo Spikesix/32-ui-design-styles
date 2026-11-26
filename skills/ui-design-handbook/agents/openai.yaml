@@ -1,0 +1,7 @@
+interface:
+  display_name: "32 UI Design Styles"
+  short_description: "Apply 32 UI languages with source-backed examples"
+  brand_color: "#4E6A59"
+  default_prompt: "Use $ui-design-handbook to create a responsive interface with the handbook's style rules, exact palette and complete states."
+policy:
+  allow_implicit_invocation: true

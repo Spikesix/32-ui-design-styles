@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ui-design-handbook",
+  "version": "1.0.0",
+  "description": "32 UI design styles, 64 palettes and runnable examples, packaged as an offline agent skill and plugin.",
+  "keywords": [
+    "ui",
+    "design",
+    "design-styles",
+    "agent-skills",
+    "design-tokens",
+    "responsive",
+    "accessibility"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "32 UI Design Styles",
+        "shortDescription": "32 styles. 64 palettes.",
+        "longDescription": "Create, restyle, compare and review app and website interfaces using 32 complete UI design profiles. Includes 64 five-role palettes, 94 handbook page references, a searchable gallery, 32 runnable HTML examples, CSS/JSON token export and contrast checks. A self-contained agent skill packaged as a plugin, with no server, account connection or API key required. Examples are authored interpretations; source text, palettes and images are identified separately. Free use includes commercial projects; resale of the package is prohibited. See LICENSE.",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "brandColor": "#4E6A59",
+        "brandColorDark": "#D4BDA4",
+        "defaultPrompt": [
+          "Create a responsive interface using a fitting handbook style, exact palette, semantic tokens and complete states.",
+          "Show the 32 UI styles with examples and help me choose one for my project.",
+          "Review my interface against the handbook and implement the necessary corrections."
+        ]
+      }
+    }
+  },
+  "homepage": "https://github.com/Spikesix/32-ui-design-styles",
+  "repository": "https://github.com/Spikesix/32-ui-design-styles",
+  "license": "LicenseRef-Free-Use-No-Resale-1.0"
+}

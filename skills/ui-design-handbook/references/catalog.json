@@ -1,0 +1,1484 @@
+{
+  "edition": "September 2026 — English",
+  "palette_role_order": [
+    "background",
+    "surface",
+    "text",
+    "primary",
+    "accent"
+  ],
+  "styles": [
+    {
+      "id": 1,
+      "slug": "minimal-functional-minimalism",
+      "name": "Minimal / Functional Minimalism",
+      "tagline": "Function before decoration.",
+      "description": "Removes visual elements that do not directly support comprehension or action. Quality comes from\nproportion, hierarchy, whitespace and consistency rather than effects.",
+      "source_pdf_page": 23,
+      "source_printed_page": 23,
+      "source_example_pdf_page": 24,
+      "reference_image": "assets/source-pages/page-024.webp",
+      "palettes": {
+        "A": {
+          "name": "Cool clarity",
+          "roles": {
+            "background": "#F7F9FB",
+            "surface": "#FFFFFF",
+            "text": "#1F2937",
+            "primary": "#2563EB",
+            "accent": "#DDE6F3"
+          },
+          "text_on_background_printed": 13.9,
+          "text_on_background_calculated": 13.90889
+        },
+        "B": {
+          "name": "Warm graphite",
+          "roles": {
+            "background": "#F7F6F2",
+            "surface": "#FFFFFF",
+            "text": "#20201F",
+            "primary": "#2F6F68",
+            "accent": "#C9B79C"
+          },
+          "text_on_background_printed": 15.1,
+          "text_on_background_calculated": 15.07937
+        }
+      },
+      "visual_dna": "•\nOne main accent with neutral surfaces\n•\nClear primary/secondary hierarchy\n•\nFew surface levels\n•\nSimple line or glyph icons\n•\nMotion used mainly for feedback",
+      "typography": "Inter, Geist, SF Pro, Helvetica or Arial. Usually one family with 3-4 weights; web body\ncommonly 15-17 px.",
+      "spacing_grid": "8 px rhythm. Outer margins 24-64 px by breakpoint; larger gaps 24/32/48.",
+      "shape_depth": "Radius 6-12 px, 1 px borders, minimal shadows only where separation is needed.",
+      "composition": "Single column, simple sidebar, or clean 12-column grid with a limited number of cards.",
+      "best_fit": "SaaS, productivity, settings, utilities, documentation.",
+      "watch_for": "Over-reduction can hide affordances. Do not make actions ambiguous just to look clean.",
+      "profile_path": "references/styles/01-minimal-functional-minimalism.md",
+      "example_path": "assets/examples/01-minimal-functional-minimalism.html"
+    },
+    {
+      "id": 2,
+      "slug": "editorial-magazine",
+      "name": "Editorial / Magazine",
+      "tagline": "The interface behaves like a contemporary publication.",
+      "description": "Uses strong typographic hierarchy, generous margins, narrative imagery and deliberate\nasymmetry. It is not simply “a serif font”; it is content-first composition.",
+      "source_pdf_page": 25,
+      "source_printed_page": 24,
+      "source_example_pdf_page": 26,
+      "reference_image": "assets/source-pages/page-026.webp",
+      "palettes": {
+        "A": {
+          "name": "Warm paper",
+          "roles": {
+            "background": "#F5F0E8",
+            "surface": "#FFFCF7",
+            "text": "#22201E",
+            "primary": "#6C5B4A",
+            "accent": "#A28F72"
+          },
+          "text_on_background_printed": 14.3,
+          "text_on_background_calculated": 14.31284
+        },
+        "B": {
+          "name": "Ink & burgundy",
+          "roles": {
+            "background": "#F7F3EC",
+            "surface": "#FFFFFF",
+            "text": "#171717",
+            "primary": "#7A2431",
+            "accent": "#CBBBA0"
+          },
+          "text_on_background_printed": 16.2,
+          "text_on_background_calculated": 16.20873
+        }
+      },
+      "visual_dna": "•\nDisplay serif or expressive sans\n•\nLarge changes in scale\n•\nColumns, pull quotes and captions\n•\nPhotography as narrative structure\n•\nWhitespace instead of excessive cards",
+      "typography": "Display: Noto Serif, Fraunces, DM Serif. Body: Inter or Source Sans. Two families with clear\nroles.",
+      "spacing_grid": "8/12-column grids. Margins 32-96 px. Section spacing 48-120 px.",
+      "shape_depth": "Thin rules, little or no radius, full-bleed or tightly cropped imagery.",
+      "composition": "Editorial split layouts, long-form pages, article indexes, feature stories.",
+      "best_fit": "Media, portfolios, storytelling marketing, culture, fashion, premium content.",
+      "watch_for": "Can reduce scan speed in task-heavy apps; oversized headlines need responsive control.",
+      "profile_path": "references/styles/02-editorial-magazine.md",
+      "example_path": "assets/examples/02-editorial-magazine.html"
+    },
+    {
+      "id": 3,
+      "slug": "swiss-international-modernist",
+      "name": "Swiss / International Modernist",
+      "tagline": "Grid, typography and objective clarity.",
+      "description": "Built on strict alignment, modular grids, sans-serif typography and functional contrast. Its visual\nstrength comes from precision rather than ornament.",
+      "source_pdf_page": 27,
+      "source_printed_page": 25,
+      "source_example_pdf_page": 28,
+      "reference_image": "assets/source-pages/page-028.webp",
+      "palettes": {
+        "A": {
+          "name": "Classic red",
+          "roles": {
+            "background": "#FFFFFF",
+            "surface": "#F4F4F4",
+            "text": "#111111",
+            "primary": "#E30613",
+            "accent": "#6B7280"
+          },
+          "text_on_background_printed": 18.9,
+          "text_on_background_calculated": 18.88306
+        },
+        "B": {
+          "name": "Modernist blue",
+          "roles": {
+            "background": "#F8F8F6",
+            "surface": "#FFFFFF",
+            "text": "#111111",
+            "primary": "#0057B8",
+            "accent": "#D1D5DB"
+          },
+          "text_on_background_printed": 17.8,
+          "text_on_background_calculated": 17.75818
+        }
+      },
+      "visual_dna": "•\nStrict geometric alignment\n•\nGrotesk sans-serif type\n•\nOne strong accent, often red\n•\nLarge numbers and labels as structure\n•\nAsymmetry inside a disciplined grid",
+      "typography": "Helvetica Neue, Arial, Inter, Univers-like grotesks. Strong weights and compact hierarchy.",
+      "spacing_grid": "4/8 px base, but the column grid dominates. Typical gaps 16/24/32.",
+      "shape_depth": "Square or tiny radii, hairline rules, almost no shadow.",
+      "composition": "12-column structures, strong key lines, split blocks, numbered sections, aligned metadata.",
+      "best_fit": "Brand sites, architecture, portfolios, cultural institutions, data storytelling.",
+      "watch_for": "Mechanical application can feel cold; alignment quality is critical.",
+      "profile_path": "references/styles/03-swiss-international-modernist.md",
+      "example_path": "assets/examples/03-swiss-international-modernist.html"
+    },
+    {
+      "id": 4,
+      "slug": "typographic-type-first",
+      "name": "Typographic / Type-first",
+      "tagline": "Typography is the primary graphic system.",
+      "description": "Text does not merely sit inside the layout; it creates the layout. Scale, weight, leading, line breaks\nand tracking act as visual objects.",
+      "source_pdf_page": 29,
+      "source_printed_page": 26,
+      "source_example_pdf_page": 30,
+      "reference_image": "assets/source-pages/page-030.webp",
+      "palettes": {
+        "A": {
+          "name": "Ink & orange",
+          "roles": {
+            "background": "#FAFAF7",
+            "surface": "#FFFFFF",
+            "text": "#1C1C1C",
+            "primary": "#FF5A36",
+            "accent": "#5D5D5D"
+          },
+          "text_on_background_printed": 16.3,
+          "text_on_background_calculated": 16.29718
+        },
+        "B": {
+          "name": "Ink & cobalt",
+          "roles": {
+            "background": "#FFFDF8",
+            "surface": "#FFFFFF",
+            "text": "#151515",
+            "primary": "#0047FF",
+            "accent": "#CFCBC2"
+          },
+          "text_on_background_printed": 18.0,
+          "text_on_background_calculated": 17.96341
+        }
+      },
+      "visual_dna": "•\nOversized headlines\n•\nControlled line breaks\n•\nExtreme size/weight hierarchy\n•\nFew supporting graphics\n•\nText blocks create rhythm",
+      "typography": "Space Grotesk, Archivo Black, display serifs or variable fonts plus a neutral body face. Keep\nbody lines around 45-75 characters.",
+      "spacing_grid": "24-96 px between major blocks; baseline rhythm matters more than card padding.",
+      "shape_depth": "Mostly flat; rules, underlines and type boxes instead of depth.",
+      "composition": "Headline-led landing pages, manifesto pages, poster-like sections, portfolios.",
+      "best_fit": "Campaigns, creative studios, events, portfolios, editorial launches.",
+      "watch_for": "Large type needs fluid sizing; do not use display faces for long body copy.",
+      "profile_path": "references/styles/04-typographic-type-first.md",
+      "example_path": "assets/examples/04-typographic-type-first.html"
+    },
+    {
+      "id": 5,
+      "slug": "saas-modern-product",
+      "name": "SaaS / Modern Product",
+      "tagline": "The default language of contemporary digital products.",
+      "description": "Combines clear hierarchy, reusable cards, systematic spacing and obvious primary actions. It is\npractical, scalable and maps cleanly to component systems.",
+      "source_pdf_page": 31,
+      "source_printed_page": 27,
+      "source_example_pdf_page": 32,
+      "reference_image": "assets/source-pages/page-032.webp",
+      "palettes": {
+        "A": {
+          "name": "Indigo product",
+          "roles": {
+            "background": "#F7F8FC",
+            "surface": "#FFFFFF",
+            "text": "#111827",
+            "primary": "#6366F1",
+            "accent": "#E0E7FF"
+          },
+          "text_on_background_printed": 16.7,
+          "text_on_background_calculated": 16.71541
+        },
+        "B": {
+          "name": "Teal product",
+          "roles": {
+            "background": "#F5FAF9",
+            "surface": "#FFFFFF",
+            "text": "#102A2A",
+            "primary": "#0F766E",
+            "accent": "#CCFBF1"
+          },
+          "text_on_background_printed": 14.4,
+          "text_on_background_calculated": 14.3689
+        }
+      },
+      "visual_dna": "•\nNeutral surfaces plus brand accent\n•\nReusable cards and panels\n•\nClear primary CTA\n•\nPredictable navigation\n•\nSystematic tokens and states",
+      "typography": "Inter, Geist, SF Pro, Manrope or similar neutral sans. Clear UI hierarchy from 12-32 px.",
+      "spacing_grid": "8 px base; component padding 12-24; sections 32-72.",
+      "shape_depth": "Radius 8-16 px, subtle borders and low elevation.",
+      "composition": "App shell, sidebar/top nav, card sections, forms, modals and detail views.",
+      "best_fit": "B2B/B2C SaaS, productivity, account portals, collaboration tools.",
+      "watch_for": "Easily becomes generic. Differentiate through type, imagery, color behavior and motion rather than random\ngradients.",
+      "profile_path": "references/styles/05-saas-modern-product.md",
+      "example_path": "assets/examples/05-saas-modern-product.html"
+    },
+    {
+      "id": 6,
+      "slug": "enterprise-productivity",
+      "name": "Enterprise / Productivity",
+      "tagline": "Information and work speed take priority.",
+      "description": "Designed for frequent use, complex workflows and high information density. Consistency,\ndiscoverability and efficiency matter more than visual spectacle.",
+      "source_pdf_page": 33,
+      "source_printed_page": 28,
+      "source_example_pdf_page": 34,
+      "reference_image": "assets/source-pages/page-034.webp",
+      "palettes": {
+        "A": {
+          "name": "Productivity blue",
+          "roles": {
+            "background": "#F6F8FA",
+            "surface": "#FFFFFF",
+            "text": "#1F2937",
+            "primary": "#2563EB",
+            "accent": "#64748B"
+          },
+          "text_on_background_printed": 13.8,
+          "text_on_background_calculated": 13.78855
+        },
+        "B": {
+          "name": "Carbon-inspired",
+          "roles": {
+            "background": "#F4F4F4",
+            "surface": "#FFFFFF",
+            "text": "#161616",
+            "primary": "#0F62FE",
+            "accent": "#525252"
+          },
+          "text_on_background_printed": 16.5,
+          "text_on_background_calculated": 16.4531
+        }
+      },
+      "visual_dna": "•\nDense but aligned information\n•\nPersistent app shell\n•\nTables and master-detail views\n•\nContextual actions\n•\nClear permission and status states",
+      "typography": "IBM Plex Sans, Inter, Segoe UI. Productive base often 14 px; expressive areas can scale\nlarger.",
+      "spacing_grid": "4/8 px foundation, compact rows and controls, deliberate grouping.",
+      "shape_depth": "Low-medium radius, restrained shadow, clear dividers and focus rings.",
+      "composition": "Top bar + side nav, data tables, drawers, inspectors, multi-pane workspaces.",
+      "best_fit": "Admin tools, CRM, ERP, internal tools, operations software.",
+      "watch_for": "Do not confuse density with clutter. Progressive disclosure and strong defaults are essential.",
+      "profile_path": "references/styles/06-enterprise-productivity.md",
+      "example_path": "assets/examples/06-enterprise-productivity.html"
+    },
+    {
+      "id": 7,
+      "slug": "data-technical-dashboard",
+      "name": "Data / Technical Dashboard",
+      "tagline": "The visual language serves monitoring and analysis.",
+      "description": "Prioritizes metrics, trends, comparisons, states and time ranges. Charts are content, not decoration,\nand hierarchy should reveal what matters immediately.",
+      "source_pdf_page": 35,
+      "source_printed_page": 29,
+      "source_example_pdf_page": 36,
+      "reference_image": "assets/source-pages/page-036.webp",
+      "palettes": {
+        "A": {
+          "name": "Telemetry blue",
+          "roles": {
+            "background": "#071426",
+            "surface": "#0D213A",
+            "text": "#E6EEF5",
+            "primary": "#3B82F6",
+            "accent": "#22D3EE"
+          },
+          "text_on_background_printed": 15.8,
+          "text_on_background_calculated": 15.75338
+        },
+        "B": {
+          "name": "Carbon analytics",
+          "roles": {
+            "background": "#161616",
+            "surface": "#262626",
+            "text": "#F4F4F4",
+            "primary": "#1192E8",
+            "accent": "#6929C4"
+          },
+          "text_on_background_printed": 16.5,
+          "text_on_background_calculated": 16.4531
+        }
+      },
+      "visual_dna": "•\nKPI strip\n•\nCharts with shared scales\n•\nDense filters and ranges\n•\nSemantic color rules\n•\nTables for exact values",
+      "typography": "Inter or IBM Plex Sans with tabular numerals; monospace only for IDs or telemetry.",
+      "spacing_grid": "4/8 px. Cards 16-24 px padding; tight rows with consistent chart gutters.",
+      "shape_depth": "Low-radius cards, fine gridlines, crisp hover/focus states.",
+      "composition": "12/16-column dashboard, resizable panels, drill-down views, comparison regions.",
+      "best_fit": "Analytics, observability, finance, IoT, business intelligence.",
+      "watch_for": "Do not use many colors without a semantic map; keep units, axes and legends explicit.",
+      "profile_path": "references/styles/07-data-technical-dashboard.md",
+      "example_path": "assets/examples/07-data-technical-dashboard.html"
+    },
+    {
+      "id": 8,
+      "slug": "industrial-control-panel",
+      "name": "Industrial / Control Panel",
+      "tagline": "System state and recognition must be immediate.",
+      "description": "Borrows from HMI/SCADA logic: fixed control regions, obvious status, alarms, toggles and numeric\nreadouts. Precision and predictability are the aesthetic.",
+      "source_pdf_page": 37,
+      "source_printed_page": 30,
+      "source_example_pdf_page": 38,
+      "reference_image": "assets/source-pages/page-038.webp",
+      "palettes": {
+        "A": {
+          "name": "Graphite status",
+          "roles": {
+            "background": "#24282B",
+            "surface": "#343A3F",
+            "text": "#E8EEF0",
+            "primary": "#39D353",
+            "accent": "#FF9F1C"
+          },
+          "text_on_background_printed": 12.7,
+          "text_on_background_calculated": 12.67798
+        },
+        "B": {
+          "name": "Safety signal",
+          "roles": {
+            "background": "#1F2326",
+            "surface": "#2B3135",
+            "text": "#F2F4F5",
+            "primary": "#FFD400",
+            "accent": "#00A3A3"
+          },
+          "text_on_background_printed": 14.3,
+          "text_on_background_calculated": 14.34746
+        }
+      },
+      "visual_dna": "•\nStatus lights with text labels\n•\nLarge numeric readouts\n•\nMode selectors\n•\nHard panel grouping\n•\nAlarm hierarchy",
+      "typography": "DIN-like sans, Roboto Condensed, IBM Plex Sans Condensed; monospace for telemetry.",
+      "spacing_grid": "4 px base, compact controls, strict alignment; larger targets for touch HMIs.",
+      "shape_depth": "Panel-like borders are acceptable; avoid decorative realism that reduces clarity.",
+      "composition": "Fixed control zones, status rail, schematic center, alarms/history panels.",
+      "best_fit": "Industrial equipment, building systems, lab tools, embedded displays.",
+      "watch_for": "Color should encode state, not decoration. Critical alarms need text/shape/sound in addition to color.",
+      "profile_path": "references/styles/08-industrial-control-panel.md",
+      "example_path": "assets/examples/08-industrial-control-panel.html"
+    },
+    {
+      "id": 9,
+      "slug": "developer-terminal",
+      "name": "Developer / Terminal",
+      "tagline": "Text-first, command-oriented and technical.",
+      "description": "Draws from terminals, code editors and developer tooling. Monospace typography, dense logs,\nkeyboard-first actions and syntax-like color create precision.",
+      "source_pdf_page": 39,
+      "source_printed_page": 31,
+      "source_example_pdf_page": 40,
+      "reference_image": "assets/source-pages/page-040.webp",
+      "palettes": {
+        "A": {
+          "name": "Terminal green",
+          "roles": {
+            "background": "#070A0D",
+            "surface": "#111827",
+            "text": "#E5E7EB",
+            "primary": "#22C55E",
+            "accent": "#2DD4BF"
+          },
+          "text_on_background_printed": 16.0,
+          "text_on_background_calculated": 16.02778
+        },
+        "B": {
+          "name": "Code blue",
+          "roles": {
+            "background": "#0D1117",
+            "surface": "#161B22",
+            "text": "#C9D1D9",
+            "primary": "#58A6FF",
+            "accent": "#3FB950"
+          },
+          "text_on_background_printed": 12.3,
+          "text_on_background_calculated": 12.26103
+        }
+      },
+      "visual_dna": "•\nMonospace core\n•\nDark background\n•\nKeyboard shortcuts\n•\nLogs and code blocks\n•\nSmall semantic accent palette",
+      "typography": "JetBrains Mono, Noto Sans Mono, IBM Plex Mono; neutral sans for chrome where useful.",
+      "spacing_grid": "4/8 px; dense rows 24-32 px, code padding 12-16, split panes.",
+      "shape_depth": "Sharp borders, tabs, splitters and minimal shadow.",
+      "composition": "Tree/sidebar, editor or workspace, terminal/log pane, command palette.",
+      "best_fit": "Developer tools, infrastructure, diagnostics, code assistants.",
+      "watch_for": "Monospace everywhere is tiring for narrative text. Maintain comfortable contrast and size for long sessions.",
+      "profile_path": "references/styles/09-developer-terminal.md",
+      "example_path": "assets/examples/09-developer-terminal.html"
+    },
+    {
+      "id": 10,
+      "slug": "material-3",
+      "name": "Material 3",
+      "tagline": "A tokenized, component-based and expressive design system.",
+      "description": "Material 3 is a complete design system with semantic color roles, type roles, shape scales,\ncomponent specifications and adaptive behavior.",
+      "source_pdf_page": 41,
+      "source_printed_page": 32,
+      "source_example_pdf_page": 42,
+      "reference_image": "assets/source-pages/page-042.webp",
+      "palettes": {
+        "A": {
+          "name": "Baseline light",
+          "roles": {
+            "background": "#F7F2FA",
+            "surface": "#E8DEF8",
+            "text": "#1D1B20",
+            "primary": "#6750A4",
+            "accent": "#B3261E"
+          },
+          "text_on_background_printed": 15.5,
+          "text_on_background_calculated": 15.47812
+        },
+        "B": {
+          "name": "Baseline dark",
+          "roles": {
+            "background": "#141218",
+            "surface": "#211F26",
+            "text": "#E6E0E9",
+            "primary": "#D0BCFF",
+            "accent": "#F2B8B5"
+          },
+          "text_on_background_printed": 14.3,
+          "text_on_background_calculated": 14.34628
+        }
+      },
+      "visual_dna": "•\nSemantic color roles\n•\nDisplay/headline/title/body/label roles\n•\nShape scale from square to full\n•\nState layers and variants\n•\nAdaptive light/dark themes",
+      "typography": "Roboto is the baseline, but brand fonts can replace roles. Work with semantic text styles,\nnot ad-hoc sizes.",
+      "spacing_grid": "4 dp logic with component-specific padding and adaptive layouts.",
+      "shape_depth": "Rounded shape scale, tonal surfaces and elevation only where needed.",
+      "composition": "Navigation bar/rail/drawer by width, cards, sheets, FABs and adaptive panes.",
+      "best_fit": "Android-first apps, cross-platform systems, products needing a mature component library.",
+      "watch_for": "Do not reduce Material to purple rounded cards; the value is the semantic system.",
+      "profile_path": "references/styles/10-material-3.md",
+      "example_path": "assets/examples/10-material-3.html"
+    },
+    {
+      "id": 11,
+      "slug": "fluent-windows-like",
+      "name": "Fluent / Windows-like",
+      "tagline": "Depth, materials and productivity with platform awareness.",
+      "description": "Fluent uses neutral/shared/brand palettes, semantic tokens, a 4 px spacing ramp, elevation and\nmaterials such as solid, acrylic, mica and smoke.",
+      "source_pdf_page": 43,
+      "source_printed_page": 33,
+      "source_example_pdf_page": 44,
+      "reference_image": "assets/source-pages/page-044.webp",
+      "palettes": {
+        "A": {
+          "name": "Fluent light",
+          "roles": {
+            "background": "#F5F5F5",
+            "surface": "#FFFFFF",
+            "text": "#242424",
+            "primary": "#0F6CBD",
+            "accent": "#D6E4FF"
+          },
+          "text_on_background_printed": 14.2,
+          "text_on_background_calculated": 14.23818
+        },
+        "B": {
+          "name": "Fluent dark",
+          "roles": {
+            "background": "#1F1F1F",
+            "surface": "#292929",
+            "text": "#FFFFFF",
+            "primary": "#479EF5",
+            "accent": "#3A3A3A"
+          },
+          "text_on_background_printed": 16.5,
+          "text_on_background_calculated": 16.48298
+        }
+      },
+      "visual_dna": "•\nSystem typography\n•\n4 px spacing foundation\n•\nAcrylic/Mica when hierarchy benefits\n•\nSubtle elevation\n•\nSemantic tokens and high-contrast support",
+      "typography": "Segoe UI or a native system stack. Web body around 14 px with a clear type ramp and\nsentence case.",
+      "spacing_grid": "Global 4 px spacing ramp with responsive gutters and regions.",
+      "shape_depth": "Medium radius, soft shadows, acrylic mainly for transient layers.",
+      "composition": "Command bars, navigation rails, pane layouts, dialogs, contextual surfaces.",
+      "best_fit": "Windows apps, enterprise tools, Microsoft ecosystem, productivity web apps.",
+      "watch_for": "Blur and materials must not reduce contrast; do not place acrylic on every card.",
+      "profile_path": "references/styles/11-fluent-windows-like.md",
+      "example_path": "assets/examples/11-fluent-windows-like.html"
+    },
+    {
+      "id": 12,
+      "slug": "apple-native-platform-native",
+      "name": "Apple Native / Platform-native",
+      "tagline": "The interface feels native to the operating system.",
+      "description": "Uses system components, safe areas, Dynamic Type, native navigation and restrained brand color.\nBehavior and conventions matter more than visual imitation.",
+      "source_pdf_page": 45,
+      "source_printed_page": 34,
+      "source_example_pdf_page": 46,
+      "reference_image": "assets/source-pages/page-046.webp",
+      "palettes": {
+        "A": {
+          "name": "Apple light",
+          "roles": {
+            "background": "#F5F5F7",
+            "surface": "#FFFFFF",
+            "text": "#1D1D1F",
+            "primary": "#007AFF",
+            "accent": "#8E8E93"
+          },
+          "text_on_background_printed": 15.5,
+          "text_on_background_calculated": 15.45676
+        },
+        "B": {
+          "name": "Apple dark",
+          "roles": {
+            "background": "#000000",
+            "surface": "#1C1C1E",
+            "text": "#F2F2F7",
+            "primary": "#0A84FF",
+            "accent": "#8E8E93"
+          },
+          "text_on_background_printed": 18.8,
+          "text_on_background_calculated": 18.81938
+        }
+      },
+      "visual_dna": "•\nSystem typography and symbols\n•\nPlatform navigation patterns\n•\nMinimal chrome\n•\nAdaptive colors/materials\n•\nStrong content focus",
+      "typography": "SF Pro on Apple platforms or the system font. Custom display type should not break\nDynamic Type or legibility.",
+      "spacing_grid": "Use safe areas and adaptive platform margins instead of fixed pixel recreation.",
+      "shape_depth": "System-like rounded controls and platform materials when appropriate.",
+      "composition": "Tab/navigation stacks, sheets, toolbars and content-first lists.",
+      "best_fit": "Native iOS, iPadOS and macOS products that value familiarity.",
+      "watch_for": "Do not copy iOS visuals onto the web without reason. Native style is behavior and convention, not just\nrounded cards.",
+      "profile_path": "references/styles/12-apple-native-platform-native.md",
+      "example_path": "assets/examples/12-apple-native-platform-native.html"
+    },
+    {
+      "id": 13,
+      "slug": "flat-design",
+      "name": "Flat Design",
+      "tagline": "Flat color, little depth, clear graphic separation.",
+      "description": "Avoids realistic textures and heavy shadows. Hierarchy comes from solid fills, typography, borders,\nspacing and clear state changes.",
+      "source_pdf_page": 47,
+      "source_printed_page": 35,
+      "source_example_pdf_page": 48,
+      "reference_image": "assets/source-pages/page-048.webp",
+      "palettes": {
+        "A": {
+          "name": "Primary flat",
+          "roles": {
+            "background": "#F8FAFC",
+            "surface": "#FFFFFF",
+            "text": "#0F172A",
+            "primary": "#1D4ED8",
+            "accent": "#06B6D4"
+          },
+          "text_on_background_printed": 17.1,
+          "text_on_background_calculated": 17.06293
+        },
+        "B": {
+          "name": "Sunset flat",
+          "roles": {
+            "background": "#FFF7ED",
+            "surface": "#FFFFFF",
+            "text": "#431407",
+            "primary": "#EA580C",
+            "accent": "#F43F5E"
+          },
+          "text_on_background_printed": 14.7,
+          "text_on_background_calculated": 14.74091
+        }
+      },
+      "visual_dna": "•\nSolid fills\n•\nSimple vector icons\n•\nNo texture\n•\nLow or no shadow\n•\nStrong color contrast",
+      "typography": "Clean sans-serif with bold headings and a simple weight range.",
+      "spacing_grid": "8 px base, block spacing 16/24/32.",
+      "shape_depth": "Flat surfaces, 0-8 px radius, borders or color rather than elevation.",
+      "composition": "Cardless sections or solid-color cards, simple navigation and forms.",
+      "best_fit": "Marketing, mobile apps, education, lightweight dashboards.",
+      "watch_for": "Clickable elements still need affordance through shape, border, state or placement.",
+      "profile_path": "references/styles/13-flat-design.md",
+      "example_path": "assets/examples/13-flat-design.html"
+    },
+    {
+      "id": 14,
+      "slug": "glassmorphism",
+      "name": "Glassmorphism",
+      "tagline": "Translucent layers over a visually rich background.",
+      "description": "Relies on translucent panels, backdrop blur, highlight borders and strong separation between\nlayers. Glass is a surface treatment, not a layout strategy.",
+      "source_pdf_page": 49,
+      "source_printed_page": 36,
+      "source_example_pdf_page": 50,
+      "reference_image": "assets/source-pages/page-050.webp",
+      "palettes": {
+        "A": {
+          "name": "Violet glass",
+          "roles": {
+            "background": "#0B1026",
+            "surface": "#172554",
+            "text": "#F4F7FF",
+            "primary": "#9B8CFF",
+            "accent": "#64D8CB"
+          },
+          "text_on_background_printed": 17.6,
+          "text_on_background_calculated": 17.55292
+        },
+        "B": {
+          "name": "Aurora glass",
+          "roles": {
+            "background": "#071A1D",
+            "surface": "#12333A",
+            "text": "#F2FFFF",
+            "primary": "#4DE2C5",
+            "accent": "#7AA7FF"
+          },
+          "text_on_background_printed": 17.5,
+          "text_on_background_calculated": 17.4737
+        }
+      },
+      "visual_dna": "•\nBackdrop blur\n•\nSemi-transparent surfaces\n•\nHighlight borders\n•\nLayered depth\n•\nColorful or photographic backdrop",
+      "typography": "Clean sans-serif, usually medium weights so text survives variable backgrounds.",
+      "spacing_grid": "8/16 px. Panels often need 16-28 px padding and strong separation.",
+      "shape_depth": "Radius 16-28 px, light borders, selective inner/outer glow.",
+      "composition": "Floating panels over hero/media backgrounds, overlays and media controls.",
+      "best_fit": "Music, media, premium dashboards, portfolio experiences, overlays.",
+      "watch_for": "Contrast is the primary risk. Add scrims/tints and never rely on blur alone.",
+      "profile_path": "references/styles/14-glassmorphism.md",
+      "example_path": "assets/examples/14-glassmorphism.html"
+    },
+    {
+      "id": 15,
+      "slug": "neumorphism-soft-ui",
+      "name": "Neumorphism / Soft UI",
+      "tagline": "Controls appear to rise from the same surface.",
+      "description": "Uses very similar background/surface colors plus paired light and dark shadows to create raised or\ninset controls.",
+      "source_pdf_page": 51,
+      "source_printed_page": 37,
+      "source_example_pdf_page": 52,
+      "reference_image": "assets/source-pages/page-052.webp",
+      "palettes": {
+        "A": {
+          "name": "Cool soft UI",
+          "roles": {
+            "background": "#E9EEF5",
+            "surface": "#F5F8FC",
+            "text": "#243247",
+            "primary": "#2E6CF6",
+            "accent": "#C7D0DC"
+          },
+          "text_on_background_printed": 11.1,
+          "text_on_background_calculated": 11.10381
+        },
+        "B": {
+          "name": "Warm clay UI",
+          "roles": {
+            "background": "#ECE7E1",
+            "surface": "#F7F3EE",
+            "text": "#3A332D",
+            "primary": "#B7794A",
+            "accent": "#D5CDC4"
+          },
+          "text_on_background_printed": 10.1,
+          "text_on_background_calculated": 10.10103
+        }
+      },
+      "visual_dna": "•\nSingle-tone surface\n•\nPaired soft shadows\n•\nRounded geometry\n•\nLow visual contrast\n•\nTactile raised/inset states",
+      "typography": "Simple sans with medium weights; typography must provide contrast that surfaces do not.",
+      "spacing_grid": "8/16 px with enough breathing room for shadows to read.",
+      "shape_depth": "Radius 12-24 px, long soft shadows, inset inputs.",
+      "composition": "Centered control surfaces, stacked groups, large tactile controls.",
+      "best_fit": "Small focused tools, calculators, audio controls, concept interfaces.",
+      "watch_for": "High accessibility risk from low non-text contrast; production UI needs explicit borders and states.",
+      "profile_path": "references/styles/15-neumorphism-soft-ui.md",
+      "example_path": "assets/examples/15-neumorphism-soft-ui.html"
+    },
+    {
+      "id": 16,
+      "slug": "skeuomorphism",
+      "name": "Skeuomorphism",
+      "tagline": "Digital elements imitate physical objects or materials.",
+      "description": "Textures, realistic highlights, bevels and physical metaphors create tactile familiarity. Today it is\nusually most effective when used selectively.",
+      "source_pdf_page": 53,
+      "source_printed_page": 38,
+      "source_example_pdf_page": 54,
+      "reference_image": "assets/source-pages/page-054.webp",
+      "palettes": {
+        "A": {
+          "name": "Leather & brass",
+          "roles": {
+            "background": "#3A2418",
+            "surface": "#7A4C2E",
+            "text": "#F2E0BD",
+            "primary": "#D7B989",
+            "accent": "#1B1715"
+          },
+          "text_on_background_printed": 11.2,
+          "text_on_background_calculated": 11.1886
+        },
+        "B": {
+          "name": "Brushed metal",
+          "roles": {
+            "background": "#D8DCE1",
+            "surface": "#F2F4F6",
+            "text": "#20252B",
+            "primary": "#6A7682",
+            "accent": "#AEB6BF"
+          },
+          "text_on_background_printed": 11.2,
+          "text_on_background_calculated": 11.20143
+        }
+      },
+      "visual_dna": "•\nMaterial textures\n•\nRealistic lighting\n•\nPhysical metaphors\n•\nTactile controls\n•\nDecorative detail",
+      "typography": "Type follows the metaphor, but long text still needs a highly readable sans or serif.",
+      "spacing_grid": "Keep an underlying 8 px system even when decoration is irregular.",
+      "shape_depth": "Bevels, embossing, realistic shadows and material surfaces.",
+      "composition": "Object-like modules, instrument panels and scene-based interfaces.",
+      "best_fit": "Vintage instruments, games, niche experiences, one-purpose branded tools.",
+      "watch_for": "Texture must not reduce readability; the metaphor should improve interaction, not only nostalgia.",
+      "profile_path": "references/styles/16-skeuomorphism.md",
+      "example_path": "assets/examples/16-skeuomorphism.html"
+    },
+    {
+      "id": 17,
+      "slug": "bento-modular",
+      "name": "Bento / Modular",
+      "tagline": "Information is organized into unequal tiles.",
+      "description": "Primarily a layout language. Large and small self-contained modules create a scannable, responsive\nsurface while expressing hierarchy through size.",
+      "source_pdf_page": 55,
+      "source_printed_page": 39,
+      "source_example_pdf_page": 56,
+      "reference_image": "assets/source-pages/page-056.webp",
+      "palettes": {
+        "A": {
+          "name": "Soft modular",
+          "roles": {
+            "background": "#F7F8FA",
+            "surface": "#FFFFFF",
+            "text": "#14171A",
+            "primary": "#4F46E5",
+            "accent": "#DDF7EF"
+          },
+          "text_on_background_printed": 16.9,
+          "text_on_background_calculated": 16.93102
+        },
+        "B": {
+          "name": "Warm modular",
+          "roles": {
+            "background": "#FFF9F2",
+            "surface": "#FFFFFF",
+            "text": "#2B2118",
+            "primary": "#E76F51",
+            "accent": "#E9C46A"
+          },
+          "text_on_background_printed": 15.1,
+          "text_on_background_calculated": 15.062
+        }
+      },
+      "visual_dna": "•\nUnequal tile sizes\n•\nConsistent gaps\n•\nClear card hierarchy\n•\nSelf-contained modules\n•\nResponsive reflow",
+      "typography": "Neutral sans with strong numeric or display treatment in key tiles.",
+      "spacing_grid": "Gaps 8-16 px, tile padding 16-28, outer margins 20-48.",
+      "shape_depth": "Radius 12-24 px with subtle borders/shadows; can be flat, glass or brutalist.",
+      "composition": "CSS Grid-style spans such as 1x1, 2x1 and 2x2; reflow to 1-2 columns on mobile.",
+      "best_fit": "Feature overviews, personal dashboards, OS-like home pages, portfolios.",
+      "watch_for": "Do not make every tile visually equal. Tile size must reflect content priority.",
+      "profile_path": "references/styles/17-bento-modular.md",
+      "example_path": "assets/examples/17-bento-modular.html"
+    },
+    {
+      "id": 18,
+      "slug": "brutalism",
+      "name": "Brutalism",
+      "tagline": "Raw, direct and intentionally unpolished.",
+      "description": "Uses hard edges, default-like typography, extreme contrast and visible structure. It rejects polish as\nan end in itself.",
+      "source_pdf_page": 57,
+      "source_printed_page": 40,
+      "source_example_pdf_page": 58,
+      "reference_image": "assets/source-pages/page-058.webp",
+      "palettes": {
+        "A": {
+          "name": "Black / yellow",
+          "roles": {
+            "background": "#FFFFFF",
+            "surface": "#F2F2F2",
+            "text": "#000000",
+            "primary": "#FFE500",
+            "accent": "#FF3B30"
+          },
+          "text_on_background_printed": 21.0,
+          "text_on_background_calculated": 21.0
+        },
+        "B": {
+          "name": "Newsprint blue",
+          "roles": {
+            "background": "#F5F0E6",
+            "surface": "#FFFFFF",
+            "text": "#111111",
+            "primary": "#0057FF",
+            "accent": "#FF5A1F"
+          },
+          "text_on_background_printed": 16.6,
+          "text_on_background_calculated": 16.62533
+        }
+      },
+      "visual_dna": "•\nHard borders\n•\nBlack/white dominance\n•\nRaw system-like UI\n•\nLarge blunt typography\n•\nLittle or no shadow",
+      "typography": "Arial, Helvetica, Times, system fonts or utilitarian condensed faces.",
+      "spacing_grid": "8/16 px; spacing can feel abrupt but must remain functionally consistent.",
+      "shape_depth": "0 radius, 2-4 px borders, underlines and boxed sections.",
+      "composition": "Rigid grids, visible boundaries, large labels and stacked modules.",
+      "best_fit": "Creative portfolios, campaigns, cultural projects, experimental products.",
+      "watch_for": "“Ugly on purpose” does not justify poor UX. Keyboard access, hierarchy and readability still apply.",
+      "profile_path": "references/styles/18-brutalism.md",
+      "example_path": "assets/examples/18-brutalism.html"
+    },
+    {
+      "id": 19,
+      "slug": "neubrutalism",
+      "name": "Neubrutalism",
+      "tagline": "Brutalist structure with playful color and stronger friendliness.",
+      "description": "Keeps thick outlines and hard offset shadows while adding saturated palettes, bold type and\nsticker-like energy.",
+      "source_pdf_page": 59,
+      "source_printed_page": 41,
+      "source_example_pdf_page": 60,
+      "reference_image": "assets/source-pages/page-060.webp",
+      "palettes": {
+        "A": {
+          "name": "Candy blocks",
+          "roles": {
+            "background": "#FFF36D",
+            "surface": "#FFFFFF",
+            "text": "#111111",
+            "primary": "#FF5C8A",
+            "accent": "#73E2A7"
+          },
+          "text_on_background_printed": 16.4,
+          "text_on_background_calculated": 16.449
+        },
+        "B": {
+          "name": "Cobalt / lime",
+          "roles": {
+            "background": "#E8F0FF",
+            "surface": "#FFFFFF",
+            "text": "#111111",
+            "primary": "#0057FF",
+            "accent": "#C7FF4A"
+          },
+          "text_on_background_printed": 16.5,
+          "text_on_background_calculated": 16.49048
+        }
+      },
+      "visual_dna": "•\nThick black outlines\n•\nHard offset shadows\n•\nBright flat colors\n•\nOversized buttons\n•\nSticker-like components",
+      "typography": "Space Grotesk, Archivo Black, Cooper-like display plus a simple body sans.",
+      "spacing_grid": "8/16 px; large components, 12-24 px gaps, 48-80 px sections.",
+      "shape_depth": "Radius 6-14 px, 2-4 px borders, 4-8 px no-blur shadows.",
+      "composition": "Stacked cards, boxed navigation, bold CTA strips and simple grids.",
+      "best_fit": "Startups, creator tools, education, youth brands, playful landing pages.",
+      "watch_for": "Do not outline, shadow and color every component. Quiet regions are required for hierarchy.",
+      "profile_path": "references/styles/19-neubrutalism.md",
+      "example_path": "assets/examples/19-neubrutalism.html"
+    },
+    {
+      "id": 20,
+      "slug": "maximalism",
+      "name": "Maximalism",
+      "tagline": "Controlled visual abundance instead of reduction.",
+      "description": "Layers, patterns, imagery, multiple accents and different type scales coexist. Success depends on\nrules that prevent “more” from becoming random.",
+      "source_pdf_page": 61,
+      "source_printed_page": 42,
+      "source_example_pdf_page": 62,
+      "reference_image": "assets/source-pages/page-062.webp",
+      "palettes": {
+        "A": {
+          "name": "Dark jewel",
+          "roles": {
+            "background": "#111827",
+            "surface": "#1F2937",
+            "text": "#F9FAFB",
+            "primary": "#F43F5E",
+            "accent": "#F59E0B"
+          },
+          "text_on_background_printed": 17.0,
+          "text_on_background_calculated": 16.97539
+        },
+        "B": {
+          "name": "Bright gallery",
+          "roles": {
+            "background": "#FFF4E6",
+            "surface": "#FFFFFF",
+            "text": "#241235",
+            "primary": "#7C3AED",
+            "accent": "#00A896"
+          },
+          "text_on_background_printed": 15.9,
+          "text_on_background_calculated": 15.94047
+        }
+      },
+      "visual_dna": "•\nLayering and overlap\n•\nMultiple accents\n•\nExpressive typography\n•\nPattern + image + illustration\n•\nDeliberate visual surprise",
+      "typography": "One calm body family plus one or two display voices.",
+      "spacing_grid": "Keep a hidden 8 px grid under the visual complexity; sections often 48-100 px apart.",
+      "shape_depth": "Mixed radii, cutouts, stickers and textured backgrounds.",
+      "composition": "Layered sections, collage heroes, asymmetric grids and expressive transitions.",
+      "best_fit": "Culture, fashion, music, events, creative agencies.",
+      "watch_for": "Each viewport still needs a focal point. Keep critical forms and checkout flows quieter.",
+      "profile_path": "references/styles/20-maximalism.md",
+      "example_path": "assets/examples/20-maximalism.html"
+    },
+    {
+      "id": 21,
+      "slug": "luxury-premium",
+      "name": "Luxury / Premium",
+      "tagline": "Perceived value through space, type and controlled detail.",
+      "description": "Uses refined typography, strong imagery, muted palettes and generous whitespace so each element\nfeels deliberate and important.",
+      "source_pdf_page": 63,
+      "source_printed_page": 43,
+      "source_example_pdf_page": 64,
+      "reference_image": "assets/source-pages/page-064.webp",
+      "palettes": {
+        "A": {
+          "name": "Obsidian gold",
+          "roles": {
+            "background": "#0E0E0E",
+            "surface": "#181818",
+            "text": "#F4EFE6",
+            "primary": "#C7A86D",
+            "accent": "#756B5B"
+          },
+          "text_on_background_printed": 16.9,
+          "text_on_background_calculated": 16.85546
+        },
+        "B": {
+          "name": "Ivory oxblood",
+          "roles": {
+            "background": "#F6F0E6",
+            "surface": "#FFFCF7",
+            "text": "#261B1B",
+            "primary": "#7A2431",
+            "accent": "#B08D57"
+          },
+          "text_on_background_printed": 14.8,
+          "text_on_background_calculated": 14.76099
+        }
+      },
+      "visual_dna": "•\nLarge whitespace\n•\nEditorial serif\n•\nHigh-quality imagery\n•\nRestrained warm or metallic accent\n•\nSlow, deliberate transitions",
+      "typography": "Fraunces, Playfair or similar display serif plus a clean sans body; wider tracking for small\nlabels.",
+      "spacing_grid": "Outer margins 48-120 px, sections 80-160, often narrower reading widths.",
+      "shape_depth": "Low radius or square geometry, thin rules and minimal shadow.",
+      "composition": "Full-bleed imagery with narrow text blocks and editorial product presentation.",
+      "best_fit": "Luxury goods, architecture, hospitality, premium services, art.",
+      "watch_for": "Do not use low-contrast gray text in the name of elegance. Premium does not excuse poor legibility.",
+      "profile_path": "references/styles/21-luxury-premium.md",
+      "example_path": "assets/examples/21-luxury-premium.html"
+    },
+    {
+      "id": 22,
+      "slug": "dark-cinematic",
+      "name": "Dark Cinematic",
+      "tagline": "An immersive dark stage where light creates hierarchy.",
+      "description": "Large visual backgrounds, gradients, selective glow and controlled contrast create cinematic\natmosphere, often with UI layered over media.",
+      "source_pdf_page": 65,
+      "source_printed_page": 44,
+      "source_example_pdf_page": 66,
+      "reference_image": "assets/source-pages/page-066.webp",
+      "palettes": {
+        "A": {
+          "name": "Midnight violet",
+          "roles": {
+            "background": "#05070D",
+            "surface": "#111A2E",
+            "text": "#D8E8FF",
+            "primary": "#7C3AED",
+            "accent": "#25345A"
+          },
+          "text_on_background_printed": 16.2,
+          "text_on_background_calculated": 16.21477
+        },
+        "B": {
+          "name": "Forest amber",
+          "roles": {
+            "background": "#07100E",
+            "surface": "#13211D",
+            "text": "#EDE8DD",
+            "primary": "#D49A43",
+            "accent": "#315B4A"
+          },
+          "text_on_background_printed": 15.8,
+          "text_on_background_calculated": 15.77583
+        }
+      },
+      "visual_dna": "•\nNear-black canvas\n•\nDirectional light or glow\n•\nFull-bleed imagery/video\n•\nLarge display type\n•\nSparse controls",
+      "typography": "Display sans or serif with strong contrast; body 15-18 px, avoiding thin weights.",
+      "spacing_grid": "Large section spacing 64-140 px; overlay padding 20-32.",
+      "shape_depth": "Dark translucent panels, soft gradients and restrained glow.",
+      "composition": "Hero-led scroll, immersive sections, media panels and minimal navigation.",
+      "best_fit": "Entertainment, games, media, premium technology, storytelling.",
+      "watch_for": "Pure black with pure white everywhere is tiring; use tonal dark surfaces and test focus/contrast.",
+      "profile_path": "references/styles/22-dark-cinematic.md",
+      "example_path": "assets/examples/22-dark-cinematic.html"
+    },
+    {
+      "id": 23,
+      "slug": "organic-humanist",
+      "name": "Organic / Humanist",
+      "tagline": "Soft, natural and less mechanically geometric.",
+      "description": "Earthy colors, rounded or irregular shapes, natural imagery and humanist typography create\nwarmth without becoming childish.",
+      "source_pdf_page": 67,
+      "source_printed_page": 45,
+      "source_example_pdf_page": 68,
+      "reference_image": "assets/source-pages/page-068.webp",
+      "palettes": {
+        "A": {
+          "name": "Sage earth",
+          "roles": {
+            "background": "#F3F0E7",
+            "surface": "#FFFFFF",
+            "text": "#29433A",
+            "primary": "#67805F",
+            "accent": "#A77D56"
+          },
+          "text_on_background_printed": 9.4,
+          "text_on_background_calculated": 9.41092
+        },
+        "B": {
+          "name": "Clay & mineral",
+          "roles": {
+            "background": "#F7F1E7",
+            "surface": "#FFFFFF",
+            "text": "#2F3A35",
+            "primary": "#B66D4A",
+            "accent": "#6B8793"
+          },
+          "text_on_background_printed": 10.5,
+          "text_on_background_calculated": 10.51526
+        }
+      },
+      "visual_dna": "•\nEarth and plant palette\n•\nSoft irregular geometry\n•\nNatural imagery\n•\nHumanist type\n•\nGentle motion",
+      "typography": "Humanist sans such as Source Sans or a warm serif for headings.",
+      "spacing_grid": "8 px foundation with larger 24/32/48 gaps; decorative shapes can break the grid visually.",
+      "shape_depth": "Large radii, blobs, soft dividers and low shadow.",
+      "composition": "Centered or asymmetric compositions with soft cards and image cutouts.",
+      "best_fit": "Wellness, sustainability, food, travel, lifestyle, education.",
+      "watch_for": "Muted palettes still need sufficient contrast; irregular decoration must not distort hit areas.",
+      "profile_path": "references/styles/23-organic-humanist.md",
+      "example_path": "assets/examples/23-organic-humanist.html"
+    },
+    {
+      "id": 24,
+      "slug": "illustration-led-artistic",
+      "name": "Illustration-led / Artistic",
+      "tagline": "The illustration system becomes the brand language.",
+      "description": "Custom illustrations, characters or abstract art define sections, empty states and storytelling while\ninterface chrome stays relatively simple.",
+      "source_pdf_page": 69,
+      "source_printed_page": 46,
+      "source_example_pdf_page": 70,
+      "reference_image": "assets/source-pages/page-070.webp",
+      "palettes": {
+        "A": {
+          "name": "Soft artbook",
+          "roles": {
+            "background": "#F5F6FA",
+            "surface": "#FFFFFF",
+            "text": "#23395B",
+            "primary": "#8EA6FF",
+            "accent": "#FF9B7A"
+          },
+          "text_on_background_printed": 10.8,
+          "text_on_background_calculated": 10.7564
+        },
+        "B": {
+          "name": "Studio coral",
+          "roles": {
+            "background": "#FFF7F0",
+            "surface": "#FFFFFF",
+            "text": "#2D2440",
+            "primary": "#FF7E67",
+            "accent": "#54B6A8"
+          },
+          "text_on_background_printed": 13.8,
+          "text_on_background_calculated": 13.77962
+        }
+      },
+      "visual_dna": "•\nCustom visual vocabulary\n•\nIllustrated hero scenes\n•\nNarrative empty states\n•\nBrand-specific shapes\n•\nMotion tied to artwork",
+      "typography": "Supportive neutral sans, or a matching display face used sparingly.",
+      "spacing_grid": "Generous 24-64 px around artwork; composition can be asymmetrical.",
+      "shape_depth": "UI surfaces stay simple; the artwork provides personality rather than heavy shadows.",
+      "composition": "Illustrated hero, feature bands, onboarding scenes and custom empty states.",
+      "best_fit": "Education, consumer fintech, wellness, creator products, brand storytelling.",
+      "watch_for": "Maintain a consistent illustration system: line weight, palette, perspective and texture.",
+      "profile_path": "references/styles/24-illustration-led-artistic.md",
+      "example_path": "assets/examples/24-illustration-led-artistic.html"
+    },
+    {
+      "id": 25,
+      "slug": "hand-drawn-sketch",
+      "name": "Hand-drawn / Sketch",
+      "tagline": "Intentional human imperfection.",
+      "description": "Doodles, rough strokes, marker-like annotations and paper cues create a notebook, workshop or\nideation feel.",
+      "source_pdf_page": 71,
+      "source_printed_page": 47,
+      "source_example_pdf_page": 72,
+      "reference_image": "assets/source-pages/page-072.webp",
+      "palettes": {
+        "A": {
+          "name": "Paper & pencil",
+          "roles": {
+            "background": "#FAF4E8",
+            "surface": "#FFFDF8",
+            "text": "#2B2A27",
+            "primary": "#F2C94C",
+            "accent": "#6B8E72"
+          },
+          "text_on_background_printed": 13.1,
+          "text_on_background_calculated": 13.10163
+        },
+        "B": {
+          "name": "Notebook ink",
+          "roles": {
+            "background": "#F7F1E3",
+            "surface": "#FFFDF8",
+            "text": "#243447",
+            "primary": "#D96C4A",
+            "accent": "#7A9E7E"
+          },
+          "text_on_background_printed": 11.3,
+          "text_on_background_calculated": 11.25163
+        }
+      },
+      "visual_dna": "•\nImperfect lines\n•\nSketch icons\n•\nHandwritten accents\n•\nPaper and ink cues\n•\nLoose annotation style",
+      "typography": "Readable body sans or serif plus a handwritten accent for headings and annotations only.",
+      "spacing_grid": "Underlying 8 px grid; 2-6 px optical offsets can add a human feel.",
+      "shape_depth": "Rough borders, underline strokes, tape/sticker motifs and minimal shadow.",
+      "composition": "Notebook layouts, annotated cards and informal navigation.",
+      "best_fit": "Education, ideation tools, workshops, creative portfolios.",
+      "watch_for": "Handwritten body text harms readability; keep it as an accent.",
+      "profile_path": "references/styles/25-hand-drawn-sketch.md",
+      "example_path": "assets/examples/25-hand-drawn-sketch.html"
+    },
+    {
+      "id": 26,
+      "slug": "playful-toy-like",
+      "name": "Playful / Toy-like",
+      "tagline": "Friendly, vivid and highly responsive.",
+      "description": "Large rounded components, bright colors, mascots, soft icons and springy motion make the product\nfeel approachable and energetic.",
+      "source_pdf_page": 73,
+      "source_printed_page": 48,
+      "source_example_pdf_page": 74,
+      "reference_image": "assets/source-pages/page-074.webp",
+      "palettes": {
+        "A": {
+          "name": "Pastel confetti",
+          "roles": {
+            "background": "#FFF8F2",
+            "surface": "#FFFFFF",
+            "text": "#2B2340",
+            "primary": "#FF6B8A",
+            "accent": "#6C63FF"
+          },
+          "text_on_background_printed": 14.1,
+          "text_on_background_calculated": 14.08526
+        },
+        "B": {
+          "name": "Sky candy",
+          "roles": {
+            "background": "#F4FBFF",
+            "surface": "#FFFFFF",
+            "text": "#1F2A44",
+            "primary": "#00A6FB",
+            "accent": "#FFB703"
+          },
+          "text_on_background_printed": 13.6,
+          "text_on_background_calculated": 13.63925
+        }
+      },
+      "visual_dna": "•\nRounded geometry\n•\nBright or pastel palette\n•\nLarge CTAs\n•\nFriendly illustration or mascot\n•\nBouncy but purposeful motion",
+      "typography": "Nunito, Quicksand, Fredoka-like display plus a neutral body face.",
+      "spacing_grid": "8/12 px base, large 44-56+ targets and generous internal padding.",
+      "shape_depth": "Pills, 16-28 px radii, soft shadows and colorful selected states.",
+      "composition": "Bottom navigation, large cards, step-by-step flows, rewards and progress.",
+      "best_fit": "Learning, family apps, gamified products, consumer onboarding.",
+      "watch_for": "Critical financial, legal or medical states should still communicate seriousness.",
+      "profile_path": "references/styles/26-playful-toy-like.md",
+      "example_path": "assets/examples/26-playful-toy-like.html"
+    },
+    {
+      "id": 27,
+      "slug": "geometric-memphis",
+      "name": "Geometric / Memphis",
+      "tagline": "Shapes and patterns are the core visual vocabulary.",
+      "description": "Circles, lines, triangles, grids, cutouts and repeating motifs create a recognizable composition that\ncan be modernist or playful.",
+      "source_pdf_page": 75,
+      "source_printed_page": 49,
+      "source_example_pdf_page": 76,
+      "reference_image": "assets/source-pages/page-076.webp",
+      "palettes": {
+        "A": {
+          "name": "Memphis primary",
+          "roles": {
+            "background": "#FFF5E6",
+            "surface": "#FFFFFF",
+            "text": "#111111",
+            "primary": "#FF7A00",
+            "accent": "#0057FF"
+          },
+          "text_on_background_printed": 17.5,
+          "text_on_background_calculated": 17.49434
+        },
+        "B": {
+          "name": "Memphis pop",
+          "roles": {
+            "background": "#FFF4E8",
+            "surface": "#FFFFFF",
+            "text": "#111111",
+            "primary": "#FF4FA3",
+            "accent": "#00B8A9"
+          },
+          "text_on_background_printed": 17.4,
+          "text_on_background_calculated": 17.40615
+        }
+      },
+      "visual_dna": "•\nSimple geometric primitives\n•\nPattern systems\n•\nStrong shape contrast\n•\nFlat color blocks\n•\nDecorative asymmetry",
+      "typography": "Futura-like, Poppins, Montserrat or Space Grotesk.",
+      "spacing_grid": "8/16 px underlying grid; decoration can overlap while text stays aligned.",
+      "shape_depth": "Flat primitives, hard or medium radii and repeated patterns.",
+      "composition": "Hero with shape field, modular cards and geometric separators.",
+      "best_fit": "Events, culture, agencies, education, brand landing pages.",
+      "watch_for": "Decorative shapes must not look interactive; keep the interaction language distinct.",
+      "profile_path": "references/styles/27-geometric-memphis.md",
+      "example_path": "assets/examples/27-geometric-memphis.html"
+    },
+    {
+      "id": 28,
+      "slug": "retro-vintage",
+      "name": "Retro / Vintage",
+      "tagline": "Contemporary usability with a clearly chosen historical reference.",
+      "description": "Uses period typography, faded palettes, print textures, halftone or old-OS motifs while preserving\nmodern interaction behavior.",
+      "source_pdf_page": 77,
+      "source_printed_page": 50,
+      "source_example_pdf_page": 78,
+      "reference_image": "assets/source-pages/page-078.webp",
+      "palettes": {
+        "A": {
+          "name": "Mid-century print",
+          "roles": {
+            "background": "#F1E1C6",
+            "surface": "#FFF8EB",
+            "text": "#2D2926",
+            "primary": "#B94B3D",
+            "accent": "#345C55"
+          },
+          "text_on_background_printed": 11.2,
+          "text_on_background_calculated": 11.20699
+        },
+        "B": {
+          "name": "1970s earth",
+          "roles": {
+            "background": "#F6E6C2",
+            "surface": "#FFF9E9",
+            "text": "#3B2E21",
+            "primary": "#C47A2C",
+            "accent": "#6D7834"
+          },
+          "text_on_background_printed": 10.6,
+          "text_on_background_calculated": 10.6437
+        }
+      },
+      "visual_dna": "•\nEra-specific type\n•\nMuted or faded color\n•\nPaper/grain/halftone\n•\nPeriod iconography\n•\nModern UX under a retro skin",
+      "typography": "Decorative retro display for headings plus a clean readable body face.",
+      "spacing_grid": "8/16 px system with print-inspired margins 24-64.",
+      "shape_depth": "Hard borders or print textures with restrained shadow.",
+      "composition": "Poster-like landing pages, retro panels, catalog and product storytelling.",
+      "best_fit": "Music, food and beverage, fashion, games, campaigns.",
+      "watch_for": "Nostalgia should not reproduce old usability problems. Keep forms and navigation contemporary.",
+      "profile_path": "references/styles/28-retro-vintage.md",
+      "example_path": "assets/examples/28-retro-vintage.html"
+    },
+    {
+      "id": 29,
+      "slug": "y2k-chrome",
+      "name": "Y2K / Chrome",
+      "tagline": "Late-1990s and early-2000s digital futurism reinterpreted.",
+      "description": "Chrome surfaces, translucent gradients, bubble forms, electric blues/pinks and glossy 3D motifs\ncreate a techno-pop aesthetic.",
+      "source_pdf_page": 79,
+      "source_printed_page": 51,
+      "source_example_pdf_page": 80,
+      "reference_image": "assets/source-pages/page-080.webp",
+      "palettes": {
+        "A": {
+          "name": "Chrome pastel",
+          "roles": {
+            "background": "#EAF4FF",
+            "surface": "#FFFFFF",
+            "text": "#283148",
+            "primary": "#5B8CFF",
+            "accent": "#FF66B3"
+          },
+          "text_on_background_printed": 11.6,
+          "text_on_background_calculated": 11.63359
+        },
+        "B": {
+          "name": "Space chrome",
+          "roles": {
+            "background": "#0B1020",
+            "surface": "#1B2440",
+            "text": "#F5F7FF",
+            "primary": "#00CCFF",
+            "accent": "#CCFF00"
+          },
+          "text_on_background_printed": 17.7,
+          "text_on_background_calculated": 17.69812
+        }
+      },
+      "visual_dna": "•\nChrome or metallic accents\n•\nGlossy gradients\n•\nBubble shapes\n•\nIridescent highlights\n•\nTechno display type",
+      "typography": "Futuristic or rounded display plus clean sans body; extended/condensed labels can\nreinforce the era.",
+      "spacing_grid": "Medium-large gaps and more layering than strict flat grids.",
+      "shape_depth": "High-gloss gradients, glass bubbles and chrome borders.",
+      "composition": "Layered hero, floating capsules, 3D logos and sticker-like UI.",
+      "best_fit": "Fashion, music, creative portfolios, youth campaigns.",
+      "watch_for": "Reflective textures behind body text quickly damage contrast and readability.",
+      "profile_path": "references/styles/29-y2k-chrome.md",
+      "example_path": "assets/examples/29-y2k-chrome.html"
+    },
+    {
+      "id": 30,
+      "slug": "cyberpunk-neon-sci-fi",
+      "name": "Cyberpunk / Neon Sci-fi",
+      "tagline": "Dark technical interfaces with selective neon signals.",
+      "description": "Uses HUD motifs, grids, glowing strokes and high-tech type. It works when only active or important\nelements glow.",
+      "source_pdf_page": 81,
+      "source_printed_page": 52,
+      "source_example_pdf_page": 82,
+      "reference_image": "assets/source-pages/page-082.webp",
+      "palettes": {
+        "A": {
+          "name": "Cyan / magenta",
+          "roles": {
+            "background": "#04060B",
+            "surface": "#111827",
+            "text": "#E6F7FF",
+            "primary": "#00E5FF",
+            "accent": "#FF2DAA"
+          },
+          "text_on_background_printed": 18.4,
+          "text_on_background_calculated": 18.44795
+        },
+        "B": {
+          "name": "Acid violet",
+          "roles": {
+            "background": "#070707",
+            "surface": "#171717",
+            "text": "#F5F5F5",
+            "primary": "#C7FF00",
+            "accent": "#7C3AED"
+          },
+          "text_on_background_printed": 18.5,
+          "text_on_background_calculated": 18.47682
+        }
+      },
+      "visual_dna": "•\nNear-black base\n•\nCyan and magenta neon\n•\nHUD lines/grids\n•\nCondensed or mono labels\n•\nScanning/data motion cues",
+      "typography": "Rajdhani/Orbitron-like display plus JetBrains Mono or Inter body; avoid condensed body\ntext.",
+      "spacing_grid": "4/8 px dense system; panel padding 12-20 with thin separators.",
+      "shape_depth": "Sharp or clipped corners; glow only for active or critical states.",
+      "composition": "Dense dashboards, side panels, central maps/telemetry and overlays.",
+      "best_fit": "Games, sci-fi media, experimental tech, themed dashboards.",
+      "watch_for": "Neon on black can cause halos and fatigue; use neutral text tones and restrained glow.",
+      "profile_path": "references/styles/30-cyberpunk-neon-sci-fi.md",
+      "example_path": "assets/examples/30-cyberpunk-neon-sci-fi.html"
+    },
+    {
+      "id": 31,
+      "slug": "spatial-3d-ui",
+      "name": "Spatial / 3D UI",
+      "tagline": "Depth, perspective and 3D objects are part of the interaction model.",
+      "description": "3D assets, parallax, lighting, camera motion or spatial placement create real depth rather than\nsimply placing a render in a hero.",
+      "source_pdf_page": 83,
+      "source_printed_page": 53,
+      "source_example_pdf_page": 84,
+      "reference_image": "assets/source-pages/page-084.webp",
+      "palettes": {
+        "A": {
+          "name": "Cool spatial",
+          "roles": {
+            "background": "#F6F8FC",
+            "surface": "#FFFFFF",
+            "text": "#1E293B",
+            "primary": "#6F7CFF",
+            "accent": "#AAB7CE"
+          },
+          "text_on_background_printed": 13.8,
+          "text_on_background_calculated": 13.75878
+        },
+        "B": {
+          "name": "Deep spatial",
+          "roles": {
+            "background": "#0B1020",
+            "surface": "#172033",
+            "text": "#F3F6FF",
+            "primary": "#7AA2FF",
+            "accent": "#B88CFF"
+          },
+          "text_on_background_printed": 17.5,
+          "text_on_background_calculated": 17.52362
+        }
+      },
+      "visual_dna": "•\n3D objects as content\n•\nLayered depth planes\n•\nConsistent lighting\n•\nParallax and perspective\n•\nSpatial navigation cues",
+      "typography": "Neutral sans so typography does not compete with 3D content; labels should remain stable\nand crisp.",
+      "spacing_grid": "Generous 24-64 px gaps; keep 2D controls clear of moving 3D backgrounds.",
+      "shape_depth": "Realistic or soft shadows, depth cues and floating panels.",
+      "composition": "3D hero, product configurator, spatial canvas and mixed 2D/3D control docks.",
+      "best_fit": "Product configurators, architecture, XR, games, premium product sites.",
+      "watch_for": "Performance and motion sickness are real constraints. Provide reduced-motion and static fallbacks.",
+      "profile_path": "references/styles/31-spatial-3d-ui.md",
+      "example_path": "assets/examples/31-spatial-3d-ui.html"
+    },
+    {
+      "id": 32,
+      "slug": "monochrome",
+      "name": "Monochrome",
+      "tagline": "Hierarchy without dependence on multiple colors.",
+      "description": "Uses one hue family or grayscale and relies on luminance, typography, stroke, pattern and spacing\nfor state and hierarchy.",
+      "source_pdf_page": 85,
+      "source_printed_page": 54,
+      "source_example_pdf_page": 86,
+      "reference_image": "assets/source-pages/page-086.webp",
+      "palettes": {
+        "A": {
+          "name": "Neutral grayscale",
+          "roles": {
+            "background": "#FFFFFF",
+            "surface": "#F3F4F6",
+            "text": "#111827",
+            "primary": "#374151",
+            "accent": "#9CA3AF"
+          },
+          "text_on_background_printed": 17.7,
+          "text_on_background_calculated": 17.73972
+        },
+        "B": {
+          "name": "Warm monochrome",
+          "roles": {
+            "background": "#F6F1E8",
+            "surface": "#FFFDF8",
+            "text": "#1F1D1A",
+            "primary": "#4B4742",
+            "accent": "#B8B0A3"
+          },
+          "text_on_background_printed": 14.9,
+          "text_on_background_calculated": 14.94561
+        }
+      },
+      "visual_dna": "•\nSingle hue or grayscale\n•\nStrong value contrast\n•\nTypography-led hierarchy\n•\nBorders or patterns for state\n•\nMinimal semantic color exceptions",
+      "typography": "Any family can work if it offers enough weights and styles for hierarchy.",
+      "spacing_grid": "8/16 px; whitespace and grouping become more important because color coding is limited.",
+      "shape_depth": "Flat or subtle depth, one or two border weights and a clear focus outline.",
+      "composition": "Single-column, disciplined grid or cardless product layouts driven by value and type.",
+      "best_fit": "Minimal products, portfolios, content sites, premium tools.",
+      "watch_for": "Error, success and status states may still need icons, labels or limited semantic color exceptions.",
+      "profile_path": "references/styles/32-monochrome.md",
+      "example_path": "assets/examples/32-monochrome.html"
+    }
+  ]
+}

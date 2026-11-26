@@ -1,0 +1,67 @@
+32 UI Design Styles - Free Use, No Resale License 1.0
+SPDX-License-Identifier: LicenseRef-Free-Use-No-Resale-1.0
+
+Copyright (c) 2026 32 UI Design Styles contributors
+
+1. Scope
+
+"Package" means the original material in this repository, including the
+handbook content, images, style profiles, palettes, agent skill, plugin,
+example collection, documentation and helper code, and modified versions
+of that material. This license applies only to rights held by the contributors;
+third-party material, trademarks and linked resources retain their own rights.
+
+"Output" means an application, website, design or other end-user work created
+using the Package, including adapted example code and exported design tokens,
+whose primary purpose is not to distribute the Package as a reusable resource.
+
+2. Permission
+
+Permission is granted, free of charge, to any person to access, use, study,
+copy and modify the Package for personal, educational and commercial purposes.
+You may create Outputs, provide paid services using the Package, and use,
+distribute, license and sell your Outputs under terms you choose. Attribution
+to this Package is not required in Outputs.
+
+You may redistribute the Package, in original or modified form, without charge,
+provided you retain this license and the applicable copyright notices, identify
+material modifications, and give recipients the same permissions and restrictions
+for the Package material. You retain copyright in your own contributions.
+
+3. No resale of the Package
+
+You may not sell, sublicense for a fee, rent, paywall or otherwise charge for
+access to or distribution of the Package, any substantially equivalent modified
+version, or a substantial part of its material as a reusable handbook, plugin,
+skill, template collection, design library, dataset or similar resource.
+
+This restriction also applies to a paid bundle, subscription or service when
+access to the Package as a reusable resource is a material part of what the
+customer pays for. It does not prohibit charging for development, consulting,
+customization or other services, or selling Outputs as defined above.
+
+4. Notices and third-party rights
+
+Do not remove this license or misrepresent the origin of redistributed Package
+material. No trademark rights or endorsement are granted. Rights that cannot
+be restricted by applicable law, including applicable copyright exceptions,
+remain unaffected. Permissions beyond this license require separate permission
+from the relevant rights holder.
+
+5. Termination
+
+The permissions granted by this license terminate if you violate its terms.
+They are reinstated when the violation is cured within 30 days after discovery,
+unless the relevant rights holder expressly terminates them for a repeated
+violation. Rights previously granted to compliant recipients are not affected.
+
+6. Disclaimer
+
+THE PACKAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW,
+THE CONTRIBUTORS ARE NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+ARISING FROM THE PACKAGE OR ITS USE.
+
+This custom license is not the MIT License and is not an OSI-approved
+open-source license.
